@@ -6,10 +6,10 @@
   "status": "converged",
   "criterion": "all",
   "n_iter": 1000,
-  "residual_drop_orders": 5.569877331,
-  "cd_change_window": 4.210860000009725e-07,
-  "cl_final": 0.5127424436,
-  "cl_error": 4.144489265112128e-07,
+  "residual_drop_orders": 5.214957692,
+  "cd_change_window": 9.128810000008647e-07,
+  "cl_final": 0.5127429192,
+  "cl_error": 8.900489265606382e-07,
   "checks": {
    "residual_drop": true,
    "cd_cauchy": true,
@@ -27,13 +27,13 @@
  },
  "n_iter": 1000,
  "iters_total": 1000,
- "wall_s_total": 2739.8260164260864,
+ "wall_s_total": 3607.1462597846985,
  "segments": [
   {
    "k": 0,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 1540.279717206955,
+   "wall_s": 2042.773092508316,
    "returncode": 0,
    "restart": false
   },
@@ -41,22 +41,22 @@
    "k": 1,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 1199.5462992191315,
+   "wall_s": 1564.3731672763824,
    "returncode": 0,
    "restart": true
   }
  ],
  "timing": {
-  "seconds_per_iter": 2.734641678,
-  "seconds_per_iter_mean": 2.633452759276768,
-  "startup_s_median": 50.85485645254323,
+  "seconds_per_iter": 3.7060400465,
+  "seconds_per_iter_mean": 3.468183564141414,
+  "startup_s_median": 67.03702202734928,
   "n_segments": 2
  },
  "prepared": {
   "kind": "design",
   "downloads": {},
   "surface_sha256": {
-   "builder": "95f832bd0b7188f6f40ba8f6289a373c824733d58e1f26f87b53765292f217a1",
+   "builder": "ae8fda31a1ff87f630c42dcd1366d40db082bd26ec459c02d7365981bdef5f56",
    "meshed": "af3bc04a210d93791658b5962f2728cef22800f7b48f0ae1b1e333b434121600"
   },
   "mesh_options": {
@@ -68,7 +68,7 @@
    "size_min": 0.00075
   },
   "mesh3d": {
-   "n_cells": 4580765,
+   "n_cells": 4582426,
    "n_wall_nodes": 160490,
    "loft_rows": [
     0,
@@ -114,7 +114,7 @@
    "y_symmetry": -0.307475277209,
    "size_factor": 1.0,
    "radius": 50.0,
-   "mesh_seconds": 316.20570397377014,
+   "mesh_seconds": 440.1581690311432,
    "gmsh_version": "4.15.2",
    "options": {
     "tool": "gmsh (OpenCASCADE loft through the data surface sections)",
@@ -173,15 +173,15 @@
    "aoa": 7.693664312361761,
    "ref_area": 1.509049143182385
   },
-  "mesh_sha256": "b67d123625a5ceb996c47eb4b020a6bb184ae720a4cf0b23a6e2f277df967cd2",
-  "mesh_bytes": 235008955,
-  "mesh_cells": 4580765,
-  "prepare_s": 316.4017970561981,
+  "mesh_sha256": "11da8b597705070f072cf2aafc371af7d377452d85feade3cac1cc6f6e59ae9b",
+  "mesh_bytes": 235082967,
+  "mesh_cells": 4582426,
+  "prepare_s": 440.4209978580475,
   "memory_prepare": {
-   "peak_used_kb": 3467792,
-   "start_used_kb": 1483252,
+   "peak_used_kb": 3488764,
+   "start_used_kb": 1528088,
    "mem_total_kb": 16366632,
-   "n_samples": 160,
+   "n_samples": 222,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
@@ -189,12 +189,12 @@
  "su2_version": "SU2 v8.5.0 \"Harrier\", The Open-Source CFD Code",
  "machine": {
   "nproc": 4,
-  "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
   "mem_total": "16366632 kB",
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "python": "3.11.18",
   "runner_os": "Linux",
-  "runner_name": "GitHub Actions 1000001346"
+  "runner_name": "GitHub Actions 1000001548"
  },
  "case_definition": {
   "name": "rt4_t4e_p1_knn_h0075",
@@ -297,26 +297,26 @@
    }
   }
  },
- "runner_commit": "d0b940c5441181c64ba6bb304dd3eaa850352457",
- "run_id": "47181250079",
+ "runner_commit": "64e5529a99ac5c6b69143d83425312bd1b394a30",
+ "run_id": "47206615263",
  "jobs": [
   {
-   "job_start": 1796324784.0,
+   "job_start": 1796337248.0,
    "run_attempt": "1",
    "job": "run"
   }
  ],
  "memory_solve_jobs": [
   {
-   "peak_used_kb": 10118212,
-   "start_used_kb": 2293096,
+   "peak_used_kb": 10061648,
+   "start_used_kb": 2195672,
    "mem_total_kb": 16366632,
-   "n_samples": 1371,
+   "n_samples": 1805,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
  ],
- "created_utc": "2026-12-03T19:57:33Z",
+ "created_utc": "2026-12-03T23:41:45Z",
  "rt4_check": {
   "inputs": {
    "ok": true,
@@ -332,6 +332,7 @@
     "runner_limits": true,
     "mpi_env": true,
     "su2_version": true,
+    "environment": true,
     "sources": true,
     "surface": true
    },
@@ -347,9 +348,9 @@
     "mesh_sha256": true,
     "solver_config": true
    },
-   "mesh_sha256_recorded": "b67d123625a5ceb996c47eb4b020a6bb184ae720a4cf0b23a6e2f277df967cd2",
+   "mesh_sha256_recorded": "11da8b597705070f072cf2aafc371af7d377452d85feade3cac1cc6f6e59ae9b",
    "mesh_sha256_expected": null
   }
  },
- "final_aoa": 6.482423381
+ "final_aoa": 6.478058213
 }
