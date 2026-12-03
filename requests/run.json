@@ -1,8 +1,15 @@
 {
- "note": "RT2 A5: rerun of rt2_a5_w3_h0300 and rt2_a5_w3_f080_h0300 (their first results were lost to the publish race and the run was cancelled while rt2_a5_w0_h0075 sat on a 4.1-order residual plateau)",
+ "note": "RT4 batch A: the four cases that converged poorly in Task 5, all their runs (configs/rt4.yaml)",
  "cases": [
-  "rt2_a5_w3_h0300",
-  "rt2_a5_w3_f080_h0300"
+  "rt4_t4e_p2_knn_h0075",
+  "rt4_t4e_p2_guided_s4_h0150",
+  "rt4_t4e_p2_knn_h0150",
+  "rt4_t4e_p2_unguided_h0150",
+  "rt4_t4e_p4_guided_s4_h0150",
+  "rt4_t4e_p2_guided_s4_h0300",
+  "rt4_t4e_p2_knn_h0300",
+  "rt4_t4e_p2_unguided_h0300",
+  "rt4_t4e_p4_guided_s4_h0300"
  ],
  "reference": false
 }
