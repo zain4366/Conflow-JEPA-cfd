@@ -1,0 +1,251 @@
+{
+ "run_id": "47181250079",
+ "created_utc": "2026-12-03T21:36:41Z",
+ "cases": {
+  "rt4_t4e_p0_guided_t40_h0075": {
+   "status": "stopped_freeze_mismatch",
+   "stop_reason": "freeze check: mesh_sha256: mesh 5dc7eed7858fc7070bc5aae0db030f270d9d196e007163dfed19c1a04eaf47ed != expected f76a9283e87c3e3e4ec0fec828b03ce2438b9dc8df5880d514f462b462efe628",
+   "n_iter": null
+  },
+  "rt4_t4e_p0_knn_h0075": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1000
+  },
+  "rt4_t4e_p1_guided_t40_h0075": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1000
+  },
+  "rt4_t4e_p1_knn_h0075": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1000
+  },
+  "rt4_t4e_p2_guided_t40_h0075": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1000
+  },
+  "rt4_t4e_p3_guided_t40_h0075": {
+   "status": "stopped_freeze_mismatch",
+   "stop_reason": "freeze check: mesh_sha256: mesh a0ecba92c0aa32c82c5aafaf5828af96f4a586b01020001ca9bd43fc0053d2a5 != expected de9ea7c11f10d43328b97e0293ef7868e92d617c5028e8ae29d698b90464772b",
+   "n_iter": null
+  },
+  "rt4_t4e_p3_knn_h0075": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p4_guided_t40_h0075": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1500
+  },
+  "rt4_t4e_p4_knn_h0075": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1500
+  },
+  "rt4_t4e_p5_guided_t40_h0075": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p5_knn_h0075": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p0_guided_t40_h0150": {
+   "status": "stopped_freeze_mismatch",
+   "stop_reason": "freeze check: mesh_sha256: mesh 193182bcfaf69d5f098ed3906b25e779e683085214a2da4e9d076c99e11388ec != expected 59516a412c359a120dc8603d34eb1c30872b03543280c5ef5b51a1848f9031cc",
+   "n_iter": null
+  },
+  "rt4_t4e_p0_guided_s4_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p0_knn_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p0_unguided_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p1_guided_t40_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p1_guided_s4_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p1_knn_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p1_unguided_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p2_guided_t40_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p3_guided_t40_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p3_guided_s4_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p3_knn_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p3_unguided_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p4_guided_t40_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p4_knn_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p4_unguided_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p5_guided_t40_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p5_guided_s4_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p5_knn_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p5_unguided_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_rt2b7_p1_guided_s4_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_rt2b7_p3_guided_t40_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_rt2b7_p4_guided_t40_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_rt2b7_p4_guided_s4_h0150": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p0_guided_t40_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p0_guided_s4_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p0_knn_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p0_unguided_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p1_guided_t40_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p1_guided_s4_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p1_knn_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p1_unguided_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p2_guided_t40_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p3_guided_t40_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p3_guided_s4_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p3_knn_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p3_unguided_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p4_guided_t40_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p4_knn_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p4_unguided_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p5_guided_t40_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p5_guided_s4_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p5_knn_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_t4e_p5_unguided_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_rt2b7_p1_guided_s4_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_rt2b7_p3_guided_t40_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_rt2b7_p4_guided_t40_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  },
+  "rt4_rt2b7_p4_guided_s4_h0300": {
+   "status": "missing",
+   "note": "no out artifact; see the Actions log of this run"
+  }
+ }
+}
