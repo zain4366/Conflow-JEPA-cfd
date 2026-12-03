@@ -1,17 +1,17 @@
 {
  "case": "rt4_t4e_p2_knn_h0075",
- "status": "unconverged",
- "stop_reason": "iteration cap 8000",
+ "status": "converged",
+ "stop_reason": null,
  "convergence": {
-  "status": "unconverged",
-  "criterion": null,
-  "n_iter": 8000,
-  "residual_drop_orders": 4.3276149020000005,
-  "cd_change_window": 3.0000004216934606e-12,
-  "cl_final": 0.3309581651,
-  "cl_error": -7.490269515741943e-11,
+  "status": "converged",
+  "criterion": "all",
+  "n_iter": 1500,
+  "residual_drop_orders": 7.499988201,
+  "cd_change_window": 1.368000000171593e-09,
+  "cl_final": 0.3309581667,
+  "cl_error": 1.5250973262048717e-09,
   "checks": {
-   "residual_drop": false,
+   "residual_drop": true,
    "cd_cauchy": true,
    "cl_target": true
   },
@@ -25,15 +25,15 @@
    "field": "rms[Rho]"
   }
  },
- "n_iter": 8000,
- "iters_total": 8000,
- "wall_s_total": 32082.21240234375,
+ "n_iter": 1500,
+ "iters_total": 1500,
+ "wall_s_total": 5250.749436378479,
  "segments": [
   {
    "k": 0,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 2569.57510638237,
+   "wall_s": 2044.1663739681244,
    "returncode": 0,
    "restart": false
   },
@@ -41,7 +41,7 @@
    "k": 1,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 1951.0527606010437,
+   "wall_s": 1595.04954123497,
    "returncode": 0,
    "restart": true
   },
@@ -49,126 +49,22 @@
    "k": 2,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 1950.4881780147552,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 3,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1956.272213935852,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 4,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1947.4363102912903,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 5,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1959.1175439357758,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 6,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1957.5263509750366,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 7,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1949.7882616519928,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 8,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1954.366049528122,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 9,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1974.6761951446533,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 10,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 2010.9365758895874,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 11,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1973.1451528072357,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 12,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1953.1011350154877,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 13,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1977.6871602535248,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 14,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 1987.1220581531525,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 15,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 2009.9213497638702,
+   "wall_s": 1611.5335211753845,
    "returncode": 0,
    "restart": true
   }
  ],
  "timing": {
-  "seconds_per_iter": 3.7281820385,
-  "seconds_per_iter_mean": 3.8393132895756312,
-  "startup_s_median": 84.50161343248703,
-  "n_segments": 16
+  "seconds_per_iter": 3.151280356,
+  "seconds_per_iter_mean": 3.3644252497858584,
+  "startup_s_median": 66.2424222703844,
+  "n_segments": 3
  },
  "prepared": {
   "kind": "design",
   "downloads": {},
   "surface_sha256": {
-   "builder": "ad4de6ed040d26f192c310e24784bffd354bc4b5c49056e37a95630b2d6445b4",
+   "builder": "f887d12f6f3d9b6b77835b84ea963fcac304b580b7ebf3e9bf435c43cbd085a8",
    "meshed": "c9f29c3cd09ee389b5af975892b1e666057ce3f565ef48ab0f9f2ef09058976c"
   },
   "mesh_options": {
@@ -180,7 +76,7 @@
    "size_min": 0.00075
   },
   "mesh3d": {
-   "n_cells": 5580788,
+   "n_cells": 5585765,
    "n_wall_nodes": 197581,
    "loft_rows": [
     0,
@@ -226,7 +122,7 @@
    "y_symmetry": -0.357762543183,
    "size_factor": 1.0,
    "radius": 50.0,
-   "mesh_seconds": 419.6507694721222,
+   "mesh_seconds": 366.1603276729584,
    "gmsh_version": "4.15.2",
    "options": {
     "tool": "gmsh (OpenCASCADE loft through the data surface sections)",
@@ -285,15 +181,15 @@
    "aoa": 6.535538434979571,
    "ref_area": 2.17916606280372
   },
-  "mesh_sha256": "c8916d96eae08ea01ce1dd4f2fb65602846a7a304d11958c59c90e54f939b812",
-  "mesh_bytes": 287080496,
-  "mesh_cells": 5580788,
-  "prepare_s": 419.9519748687744,
+  "mesh_sha256": "0214e7cd81ba2077c8b008ba20430d2d4a4185c36628da1b3dd08935ca488706",
+  "mesh_bytes": 287315706,
+  "mesh_cells": 5585765,
+  "prepare_s": 366.38744282722473,
   "memory_prepare": {
-   "peak_used_kb": 4003164,
-   "start_used_kb": 1303856,
+   "peak_used_kb": 3993924,
+   "start_used_kb": 1428620,
    "mem_total_kb": 16366632,
-   "n_samples": 211,
+   "n_samples": 185,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
@@ -301,12 +197,12 @@
  "su2_version": "SU2 v8.5.0 \"Harrier\", The Open-Source CFD Code",
  "machine": {
   "nproc": 4,
-  "cpu_model": "AMD EPYC 7763 64-Core Processor",
+  "cpu_model": "AMD EPYC 9V45 96-Core Processor",
   "mem_total": "16366632 kB",
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "python": "3.11.18",
   "runner_os": "Linux",
-  "runner_name": "GitHub Actions 1000001317"
+  "runner_name": "GitHub Actions 1000001543"
  },
  "case_definition": {
   "name": "rt4_t4e_p2_knn_h0075",
@@ -409,39 +305,26 @@
    }
   }
  },
- "runner_commit": "b5e8499ed0c3cc35bc85a687daa5d6334e9f05fa",
- "run_id": "47078635893",
+ "runner_commit": "64e5529a99ac5c6b69143d83425312bd1b394a30",
+ "run_id": "47206615263",
  "jobs": [
   {
-   "job_start": 1796290940.0,
-   "run_attempt": "1",
-   "job": "run"
-  },
-  {
-   "job_start": 1796310011.0,
+   "job_start": 1796333822.0,
    "run_attempt": "1",
    "job": "run"
   }
  ],
  "memory_solve_jobs": [
   {
-   "peak_used_kb": 12019984,
-   "start_used_kb": 2498212,
+   "peak_used_kb": 11945512,
+   "start_used_kb": 2492472,
    "mem_total_kb": 16366632,
-   "n_samples": 9097,
-   "interval_s": 2.0,
-   "source": "MemTotal - MemAvailable, /proc/meminfo"
-  },
-  {
-   "peak_used_kb": 10618252,
-   "start_used_kb": 1577748,
-   "mem_total_kb": 16366632,
-   "n_samples": 6943,
+   "n_samples": 2626,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
  ],
- "created_utc": "2026-12-03T18:52:00Z",
+ "created_utc": "2026-12-03T23:10:48Z",
  "rt4_check": {
   "inputs": {
    "ok": true,
@@ -457,6 +340,7 @@
     "runner_limits": true,
     "mpi_env": true,
     "su2_version": true,
+    "environment": true,
     "sources": true,
     "surface": true
    },
@@ -472,9 +356,9 @@
     "mesh_sha256": true,
     "solver_config": true
    },
-   "mesh_sha256_recorded": "c8916d96eae08ea01ce1dd4f2fb65602846a7a304d11958c59c90e54f939b812",
+   "mesh_sha256_recorded": "0214e7cd81ba2077c8b008ba20430d2d4a4185c36628da1b3dd08935ca488706",
    "mesh_sha256_expected": null
   }
  },
- "final_aoa": 5.851062111
+ "final_aoa": 5.848878778
 }

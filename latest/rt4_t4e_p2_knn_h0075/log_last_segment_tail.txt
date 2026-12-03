@@ -36,7 +36,7 @@ File writing frequency:
 Writing the convergence history file every 1 inner iterations.
 Writing the screen convergence history every 10 inner iterations.
 The tabular file format is CSV (.csv).
-Convergence history file name: history_seg015.
+Convergence history file name: history_seg002.
 Forces breakdown file name: forces_breakdown.dat.
 Surface file name: surface_flow.
 Volume file name: flow.
@@ -65,22 +65,22 @@ Volume output fields: COORDINATES, SOLUTION, PRIMITIVE
 
 ------------------- Geometry Preprocessing ( Zone 0 ) -------------------
 Three dimensional problem.
-993481 grid points before partitioning.
-5580788 volume elements before partitioning.
+994120 grid points before partitioning.
+5585765 volume elements before partitioning.
 3 surface markers.
 394894 boundary elements in index 0 (Marker = wing).
-7204 boundary elements in index 1 (Marker = symmetry).
+7206 boundary elements in index 1 (Marker = symmetry).
 2868 boundary elements in index 2 (Marker = farfield).
 Executing the partitioning functions.
 Building the graph adjacency structure.
-Calling ParMETIS... graph partitioning complete (21903 edge cuts).
+Calling ParMETIS... graph partitioning complete (21533 edge cuts).
 Distributing ParMETIS coloring.
 Rebalancing vertices.
 Rebalancing volume element connectivity.
 Rebalancing markers and surface elements.
-1005530 vertices including ghost points. 
-5613258 interior elements including halo cells. 
-5613258 tetrahedra.
+1005898 vertices including ghost points. 
+5617833 interior elements including halo cells. 
+5617833 tetrahedra.
 Establishing MPI communication patterns.
 Setting point connectivity.
 Renumbering points (Reverse Cuthill McKee Ordering).
@@ -88,51 +88,51 @@ Recomputing point connectivity.
 Setting element connectivity.
 Checking the numerical grid orientation.
 All volume elements are correctly oriented.
-There has been a re-orientation of 10220 TRIANGLE surface elements.
+There has been a re-orientation of 10144 TRIANGLE surface elements.
 Identifying edges and vertices.
 Setting the control volume structure.
-Volume of the computational grid: 502260.
+Volume of the computational grid: 500024.
 Searching for the closest normal neighbors to the surfaces.
 Storing a mapping from global to local point index.
 Compute the surface curvature.
-Max K: 14102.4. Mean K: 481.427. Standard deviation K: 1544.31.
+Max K: 14102.4. Mean K: 481.404. Standard deviation K: 1544.22.
 Computing mesh quality statistics for the dual control volumes.
 +--------------------------------------------------------------+
 |           Mesh Quality Metric|        Minimum|        Maximum|
 +--------------------------------------------------------------+
-|    Orthogonality Angle (deg.)|        57.6728|        84.1021|
-|     CV Face Area Aspect Ratio|        1.17202|          118.6|
-|           CV Sub-Volume Ratio|              1|        1118.16|
+|    Orthogonality Angle (deg.)|        58.8707|        84.4983|
+|     CV Face Area Aspect Ratio|        1.24942|        30.6638|
+|           CV Sub-Volume Ratio|              1|        95.1961|
 +--------------------------------------------------------------+
 Setting the multigrid structure. NMG=3
 +-------------------------------------------+
 |  MG Level|       CVs|Aggl. Rate|       CFL|
 +-------------------------------------------+
-|         0|    993481|    1/1.00|         5|
-|         1|    199393|    1/4.98|   3.33333|
+|         0|    994120|    1/1.00|         5|
+|         1|    199386|    1/4.99|   3.33333|
 
 Euler Wall Agglomeration Statistics (45° curvature threshold):
 ----------------------------------------------------------------
   Marker: wing
-    Seeds agglomerated:       15278 (95.4%)
-    Seeds rejected (>45° curv): 745 (4.6%)
+    Seeds agglomerated:       14105 (81.6%)
+    Seeds rejected (>45° curv): 3177 (18.4%)
 ----------------------------------------------------------------
-|         2|     49460|    1/4.03|  2.222222|
+|         2|     49243|    1/4.05|  2.222222|
 
 Euler Wall Agglomeration Statistics (45° curvature threshold):
 ----------------------------------------------------------------
   Marker: wing
-    Seeds agglomerated:       4140 (84.3%)
-    Seeds rejected (>45° curv): 769 (15.7%)
+    Seeds agglomerated:       3799 (53.8%)
+    Seeds rejected (>45° curv): 3257 (46.2%)
 ----------------------------------------------------------------
-|         3|     21794|    1/2.27|  1.481481|
+|         3|     21580|    1/2.28|  1.481481|
 +-------------------------------------------+
 
 Euler Wall Agglomeration Statistics (45° curvature threshold):
 ----------------------------------------------------------------
   Marker: wing
-    Seeds agglomerated:       1049 (55.5%)
-    Seeds rejected (>45° curv): 841 (44.5%)
+    Seeds agglomerated:       980 (22.6%)
+    Seeds rejected (>45° curv): 3358 (77.4%)
 ----------------------------------------------------------------
 Finding max control volume width.
 Communicating number of neighbors.
@@ -144,12 +144,12 @@ Min. coordinate in the x-direction = 0.3 m, y-direction = -3.6 m, z-direction = 
 Computing wall distances.
 
 -------------------- Solver Preprocessing ( Zone 0 ) --------------------
-WARNING: AoA in the solution file (5.851062 deg.) +
-         AoA offset in mesh file (0.000000 deg.) = 5.851062 deg.
-WARNING: SU2 will use the dCD/dCL provided in the direct solution file: -0.091265.
-WARNING: SU2 will use the dCMx/dCL provided in the direct solution file: -2.214305.
-WARNING: SU2 will use the dCMy/dCL provided in the direct solution file: -1.854762.
-WARNING: SU2 will use the dCMz/dCL provided in the direct solution file: -0.435055.
+WARNING: AoA in the solution file (5.848883 deg.) +
+         AoA offset in mesh file (0.000000 deg.) = 5.848883 deg.
+WARNING: SU2 will use the dCD/dCL provided in the direct solution file: 0.020723.
+WARNING: SU2 will use the dCMx/dCL provided in the direct solution file: -1.686697.
+WARNING: SU2 will use the dCMy/dCL provided in the direct solution file: -1.284418.
+WARNING: SU2 will use the dCMz/dCL provided in the direct solution file: -0.204165.
 Inviscid flow: Computing density based on free-stream
 temperature and pressure using the ideal gas law.
 Force coefficients computed using free-stream values.
@@ -175,9 +175,9 @@ Force coefficients computed using free-stream values.
 |               Density|       1.22498|       1.22498|    kg/m^3|             1|
 |           Temperature|        288.15|        288.15|         K|             1|
 |          Total Energy|        245722|       77865.3|   m^2/s^2|       3.15573|
-|            Velocity-X|        277.59|       279.044|       m/s|       0.99479|
+|            Velocity-X|       277.591|       279.044|       m/s|      0.994794|
 |            Velocity-Y|             0|       279.044|       m/s|             0|
-|            Velocity-Z|       28.4465|       279.044|       m/s|      0.101943|
+|            Velocity-Z|       28.4359|       279.044|       m/s|      0.101905|
 |    Velocity Magnitude|       279.044|       279.044|       m/s|             1|
 +------------------------------------------------------------------------------+
 |           Mach Number|             -|             -|         -|          0.82|
@@ -200,32 +200,32 @@ Simulation Run using the Single-zone Driver
 +-----------------------------------------------------------------------------+
 |  Inner_Iter|   Time(sec)|   Time(sec)|    rms[Rho]|          CL|          CD|
 +-----------------------------------------------------------------------------+
-|           0|    3.787640|  3.7876e+00|   -9.969148|    0.330958|    0.003914|
-|          10|    3.723562|  3.8197e+00|   -9.964222|    0.330958|    0.003914|
-|          20|    3.778978|  3.7988e+00|   -9.968814|    0.330958|    0.003914|
-|          30|    3.747902|  3.7967e+00|   -9.969157|    0.330958|    0.003914|
-|          40|    3.744246|  3.7978e+00|   -9.969166|    0.330958|    0.003914|
-|          50|    3.819237|  3.7868e+00|   -9.969143|    0.330958|    0.003914|
-|          60|    3.697843|  3.7941e+00|   -9.969147|    0.330958|    0.003914|
-|          70|    4.100634|  3.7939e+00|   -9.969148|    0.330958|    0.003914|
-|          80|    3.788799|  3.7940e+00|   -9.969148|    0.330958|    0.003914|
-|          90|    3.776181|  3.7967e+00|   -9.969149|    0.330958|    0.003914|
-|         100|    3.847873|  3.7960e+00|   -9.969148|    0.330958|    0.003914|
-|         110|    3.691320|  3.7975e+00|   -9.969147|    0.330958|    0.003914|
-|         120|    3.850670|  3.7986e+00|   -9.969148|    0.330958|    0.003914|
-|         130|    3.841285|  3.7985e+00|   -9.969148|    0.330958|    0.003914|
-|         140|    3.839998|  3.8035e+00|   -9.969148|    0.330958|    0.003914|
-|         150|    3.879999|  3.8094e+00|   -9.969148|    0.330958|    0.003914|
-|         160|    3.705149|  3.8085e+00|   -9.969148|    0.330958|    0.003914|
-|         170|    3.752386|  3.8115e+00|   -9.969148|    0.330958|    0.003914|
-|         180|    4.279315|  3.8143e+00|   -9.969148|    0.330958|    0.003914|
-|         190|    3.980594|  3.8190e+00|   -9.969148|    0.330958|    0.003914|
-|         200|    3.899129|  3.8254e+00|   -9.969148|    0.330958|    0.003914|
-|         210|    4.405163|  3.8268e+00|   -9.969148|    0.330958|    0.003914|
-|         220|    3.783041|  3.8244e+00|   -9.969148|    0.330958|    0.003914|
-|         230|    3.734608|  3.8247e+00|   -9.969148|    0.330958|    0.003914|
-|         240|    3.825807|  3.8246e+00|   -9.969148|    0.330958|    0.003914|
-|         250|    3.861758|  3.8256e+00|   -9.969148|    0.330958|    0.003914|
+|           0|    3.097529|  3.0975e+00|  -10.652850|    0.330959|    0.003895|
+|          10|    2.966921|  3.0676e+00|  -10.831922|    0.330959|    0.003895|
+|          20|    3.306953|  3.1402e+00|  -10.986764|    0.330959|    0.003895|
+|          30|    3.150789|  3.1418e+00|  -11.119333|    0.330959|    0.003895|
+|          40|    2.992003|  3.1514e+00|  -11.227541|    0.330959|    0.003895|
+|          50|    3.014286|  3.1299e+00|  -11.304970|    0.330959|    0.003895|
+|          60|    2.952213|  3.1085e+00|  -11.360412|    0.330959|    0.003895|
+|          70|    2.868977|  3.0880e+00|  -11.404106|    0.330959|    0.003895|
+|          80|    2.923244|  3.0640e+00|  -11.456103|    0.330959|    0.003895|
+|          90|    2.878932|  3.0483e+00|  -11.502095|    0.330959|    0.003895|
+|         100|    2.945423|  3.0323e+00|  -11.548256|    0.330959|    0.003895|
+|         110|    2.833469|  3.0328e+00|   -8.443827|    0.330959|    0.003895|
+|         120|    2.835417|  3.0240e+00|   -9.115826|    0.330958|    0.003895|
+|         130|    3.038545|  3.0191e+00|   -9.394853|    0.330958|    0.003895|
+|         140|    2.917737|  3.0158e+00|   -9.741204|    0.330958|    0.003895|
+|         150|    2.858154|  3.0079e+00|  -10.030155|    0.330958|    0.003895|
+|         160|    2.887757|  3.0044e+00|  -10.273209|    0.330958|    0.003895|
+|         170|    2.914604|  3.0041e+00|  -10.483867|    0.330958|    0.003895|
+|         180|    3.092623|  3.0074e+00|  -10.676694|    0.330958|    0.003895|
+|         190|    3.150772|  3.0116e+00|  -10.879034|    0.330958|    0.003895|
+|         200|    3.066340|  3.0158e+00|  -11.058053|    0.330958|    0.003895|
+|         210|    3.211200|  3.0214e+00|   -9.326962|    0.330958|    0.003895|
+|         220|    3.098072|  3.0255e+00|   -9.994237|    0.330958|    0.003895|
+|         230|    3.265218|  3.0293e+00|  -10.277630|    0.330958|    0.003895|
+|         240|    3.222221|  3.0340e+00|  -10.619944|    0.330958|    0.003895|
+|         250|    3.248191|  3.0428e+00|  -10.901497|    0.330958|    0.003895|
 +-----------------------------------------------------------------------+
 |        File Writing Summary       |              Filename             |
 +-----------------------------------------------------------------------+
@@ -237,31 +237,31 @@ Writing Flow Meta-Data file: flow.meta
 +-----------------------------------------------------------------------------+
 |  Inner_Iter|   Time(sec)|   Time(sec)|    rms[Rho]|          CL|          CD|
 +-----------------------------------------------------------------------------+
-|         260|    3.779925|  3.8381e+00|   -9.969148|    0.330958|    0.003914|
-|         270|    3.819899|  3.8371e+00|   -9.969148|    0.330958|    0.003914|
-|         280|    3.829571|  3.8398e+00|   -9.969148|    0.330958|    0.003914|
-|         290|    4.013419|  3.8444e+00|   -9.969148|    0.330958|    0.003914|
-|         300|    3.985918|  3.8475e+00|   -9.969148|    0.330958|    0.003914|
-|         310|    4.006669|  3.8530e+00|   -9.969148|    0.330958|    0.003914|
-|         320|    3.904221|  3.8557e+00|   -9.969148|    0.330958|    0.003914|
-|         330|    3.818427|  3.8560e+00|   -9.969148|    0.330958|    0.003914|
-|         340|    3.926931|  3.8575e+00|   -9.969148|    0.330958|    0.003914|
-|         350|    3.846180|  3.8586e+00|   -9.969148|    0.330958|    0.003914|
-|         360|    3.870585|  3.8586e+00|   -9.969148|    0.330958|    0.003914|
-|         370|    3.789202|  3.8589e+00|   -9.969148|    0.330958|    0.003914|
-|         380|    4.388648|  3.8605e+00|   -9.969148|    0.330958|    0.003914|
-|         390|    3.866102|  3.8606e+00|   -9.969148|    0.330958|    0.003914|
-|         400|    3.723540|  3.8603e+00|   -9.969148|    0.330958|    0.003914|
-|         410|    3.786343|  3.8573e+00|   -9.969148|    0.330958|    0.003914|
-|         420|    3.754795|  3.8564e+00|   -9.969148|    0.330958|    0.003914|
-|         430|    3.805257|  3.8567e+00|   -9.969148|    0.330958|    0.003914|
-|         440|    3.826412|  3.8560e+00|   -9.969148|    0.330958|    0.003914|
-|         450|    3.787717|  3.8573e+00|   -9.969148|    0.330958|    0.003914|
-|         460|    3.788193|  3.8571e+00|   -9.969148|    0.330958|    0.003914|
-|         470|    3.680675|  3.8542e+00|   -9.969148|    0.330958|    0.003914|
-|         480|    3.857604|  3.8541e+00|   -9.969148|    0.330958|    0.003914|
-|         490|    3.776681|  3.8531e+00|   -9.969148|    0.330958|    0.003914|
-|         499|    3.714462|  3.8505e+00|   -9.969148|    0.330958|    0.003914|
+|         260|    3.294276|  3.0559e+00|  -11.140967|    0.330958|    0.003895|
+|         270|    3.261554|  3.0645e+00|  -11.353103|    0.330958|    0.003895|
+|         280|    3.284493|  3.0704e+00|  -11.548711|    0.330958|    0.003895|
+|         290|    3.145316|  3.0754e+00|  -11.751628|    0.330958|    0.003895|
+|         300|    3.209021|  3.0795e+00|  -11.936007|    0.330958|    0.003895|
+|         310|    3.100298|  3.0839e+00|   -9.749476|    0.330958|    0.003895|
+|         320|    2.841821|  3.0800e+00|  -10.415059|    0.330958|    0.003895|
+|         330|    2.889839|  3.0758e+00|  -10.706247|    0.330958|    0.003895|
+|         340|    3.040684|  3.0745e+00|  -11.056953|    0.330958|    0.003895|
+|         350|    3.217194|  3.0775e+00|  -11.351611|    0.330958|    0.003895|
+|         360|    3.202936|  3.0774e+00|  -11.598849|    0.330958|    0.003895|
+|         370|    3.256835|  3.0787e+00|  -11.814000|    0.330958|    0.003895|
+|         380|    3.042425|  3.0776e+00|  -12.008627|    0.330958|    0.003895|
+|         390|    3.142302|  3.0781e+00|  -12.212873|    0.330958|    0.003895|
+|         400|    3.144689|  3.0796e+00|  -12.387458|    0.330958|    0.003895|
+|         410|    3.038234|  3.0821e+00|  -10.538879|    0.330958|    0.003895|
+|         420|    3.229143|  3.0824e+00|  -11.201367|    0.330958|    0.003895|
+|         430|    2.995986|  3.0833e+00|  -11.493003|    0.330958|    0.003895|
+|         440|    3.075244|  3.0830e+00|  -11.839200|    0.330958|    0.003895|
+|         450|    3.261660|  3.0830e+00|  -12.125776|    0.330958|    0.003895|
+|         460|    3.163571|  3.0835e+00|  -12.368875|    0.330958|    0.003895|
+|         470|    3.034930|  3.0848e+00|  -12.583859|    0.330958|    0.003895|
+|         480|    3.307427|  3.0871e+00|  -12.779439|    0.330958|    0.003895|
+|         490|    3.158102|  3.0894e+00|  -12.983518|    0.330958|    0.003895|
+|         499|    3.055770|  3.0906e+00|  -13.141661|    0.330958|    0.003895|
 
 ----------------------------- Solver Exit -------------------------------
 
@@ -269,7 +269,7 @@ Maximum number of iterations reached (ITER = 500) before convergence.
 +-----------------------------------------------------------------------+
 |      Convergence Field     |     Value    |   Criterion  |  Converged |
 +-----------------------------------------------------------------------+
-|                    rms[Rho]|      -9.96915|         < -16|          No|
+|                    rms[Rho]|      -13.1417|         < -16|          No|
 +-----------------------------------------------------------------------+
 -------------------------------------------------------------------------
 +-----------------------------------------------------------------------+
