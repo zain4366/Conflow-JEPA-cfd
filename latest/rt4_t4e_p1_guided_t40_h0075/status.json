@@ -6,10 +6,10 @@
   "status": "converged",
   "criterion": "all",
   "n_iter": 1000,
-  "residual_drop_orders": 6.121837908,
-  "cd_change_window": 1.0104399999870395e-07,
-  "cl_final": 0.5127419461,
-  "cl_error": -8.305107346284757e-08,
+  "residual_drop_orders": 5.887961214000001,
+  "cd_change_window": 9.841500000010162e-08,
+  "cl_final": 0.51274193,
+  "cl_error": -9.915107346269991e-08,
   "checks": {
    "residual_drop": true,
    "cd_cauchy": true,
@@ -27,13 +27,13 @@
  },
  "n_iter": 1000,
  "iters_total": 1000,
- "wall_s_total": 3635.3685235977173,
+ "wall_s_total": 3546.103317260742,
  "segments": [
   {
    "k": 0,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 2043.3821830749512,
+   "wall_s": 1994.4065771102905,
    "returncode": 0,
    "restart": false
   },
@@ -41,15 +41,15 @@
    "k": 1,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 1591.986340522766,
+   "wall_s": 1551.6967401504517,
    "returncode": 0,
    "restart": true
   }
  ],
  "timing": {
-  "seconds_per_iter": 3.7550832869999997,
-  "seconds_per_iter_mean": 3.4897664640888886,
-  "startup_s_median": 70.19037228335867,
+  "seconds_per_iter": 3.673680362,
+  "seconds_per_iter_mean": 3.4047721350838382,
+  "startup_s_median": 68.41403768937107,
   "n_segments": 2
  },
  "prepared": {
@@ -68,7 +68,7 @@
    "size_min": 0.00075
   },
   "mesh3d": {
-   "n_cells": 5319658,
+   "n_cells": 5318617,
    "n_wall_nodes": 187632,
    "loft_rows": [
     0,
@@ -114,7 +114,7 @@
    "y_symmetry": -0.337688065181,
    "size_factor": 1.0,
    "radius": 50.0,
-   "mesh_seconds": 367.23970580101013,
+   "mesh_seconds": 362.3596887588501,
    "gmsh_version": "4.15.2",
    "options": {
     "tool": "gmsh (OpenCASCADE loft through the data surface sections)",
@@ -173,15 +173,15 @@
    "aoa": 7.542945623396918,
    "ref_area": 1.9156606561467542
   },
-  "mesh_sha256": "e5f68d25e9867b10a79872928607948cbd6db875443a7ae6b21819f4a7fdb198",
-  "mesh_bytes": 273439683,
-  "mesh_cells": 5319658,
-  "prepare_s": 367.4961202144623,
+  "mesh_sha256": "ca80fdf454da0c09a4bd99cb9bca8f7a66c699946f3924cfbddaa7ecfa98dcb8",
+  "mesh_bytes": 273400138,
+  "mesh_cells": 5318617,
+  "prepare_s": 362.6079189777374,
   "memory_prepare": {
-   "peak_used_kb": 3881260,
-   "start_used_kb": 1370064,
-   "mem_total_kb": 16366632,
-   "n_samples": 185,
+   "peak_used_kb": 3873728,
+   "start_used_kb": 1622944,
+   "mem_total_kb": 16366636,
+   "n_samples": 183,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
@@ -190,11 +190,11 @@
  "machine": {
   "nproc": 4,
   "cpu_model": "AMD EPYC 9V74 80-Core Processor",
-  "mem_total": "16366632 kB",
+  "mem_total": "16366636 kB",
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "python": "3.11.18",
   "runner_os": "Linux",
-  "runner_name": "GitHub Actions 1000001342"
+  "runner_name": "GitHub Actions 1000001547"
  },
  "case_definition": {
   "name": "rt4_t4e_p1_guided_t40_h0075",
@@ -297,26 +297,26 @@
    }
   }
  },
- "runner_commit": "d0b940c5441181c64ba6bb304dd3eaa850352457",
- "run_id": "47181250079",
+ "runner_commit": "64e5529a99ac5c6b69143d83425312bd1b394a30",
+ "run_id": "47206615263",
  "jobs": [
   {
-   "job_start": 1796324784.0,
+   "job_start": 1796336978.0,
    "run_attempt": "1",
    "job": "run"
   }
  ],
  "memory_solve_jobs": [
   {
-   "peak_used_kb": 11371316,
-   "start_used_kb": 2414676,
-   "mem_total_kb": 16366632,
-   "n_samples": 1819,
+   "peak_used_kb": 11507212,
+   "start_used_kb": 2437092,
+   "mem_total_kb": 16366636,
+   "n_samples": 1774,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
  ],
- "created_utc": "2026-12-03T20:13:15Z",
+ "created_utc": "2026-12-03T23:34:57Z",
  "rt4_check": {
   "inputs": {
    "ok": true,
@@ -332,6 +332,7 @@
     "runner_limits": true,
     "mpi_env": true,
     "su2_version": true,
+    "environment": true,
     "sources": true,
     "surface": true
    },
@@ -347,9 +348,9 @@
     "mesh_sha256": true,
     "solver_config": true
    },
-   "mesh_sha256_recorded": "e5f68d25e9867b10a79872928607948cbd6db875443a7ae6b21819f4a7fdb198",
+   "mesh_sha256_recorded": "ca80fdf454da0c09a4bd99cb9bca8f7a66c699946f3924cfbddaa7ecfa98dcb8",
    "mesh_sha256_expected": null
   }
  },
- "final_aoa": 6.571443466
+ "final_aoa": 6.565274513
 }
