@@ -1,0 +1,51 @@
+{
+ "run_id": "47078635893",
+ "created_utc": "2026-12-03T19:03:39Z",
+ "cases": {
+  "rt4_t4e_p2_knn_h0075": {
+   "status": "unconverged",
+   "stop_reason": "iteration cap 8000",
+   "n_iter": 8000
+  },
+  "rt4_t4e_p2_guided_s4_h0150": {
+   "status": "unconverged",
+   "stop_reason": "iteration cap 8000",
+   "n_iter": 8000
+  },
+  "rt4_t4e_p2_knn_h0150": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1000
+  },
+  "rt4_t4e_p2_unguided_h0150": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1500
+  },
+  "rt4_t4e_p4_guided_s4_h0150": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1500
+  },
+  "rt4_t4e_p2_guided_s4_h0300": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1000
+  },
+  "rt4_t4e_p2_knn_h0300": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1000
+  },
+  "rt4_t4e_p2_unguided_h0300": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1500
+  },
+  "rt4_t4e_p4_guided_s4_h0300": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1500
+  }
+ }
+}
