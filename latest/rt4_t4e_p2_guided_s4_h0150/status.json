@@ -1,17 +1,17 @@
 {
  "case": "rt4_t4e_p2_guided_s4_h0150",
- "status": "unconverged",
- "stop_reason": "iteration cap 8000",
+ "status": "converged",
+ "stop_reason": null,
  "convergence": {
-  "status": "unconverged",
-  "criterion": null,
-  "n_iter": 8000,
-  "residual_drop_orders": 3.479609751000001,
-  "cd_change_window": 1.3112799999992486e-07,
-  "cl_final": 0.330958175,
-  "cl_error": 9.825097346816136e-09,
+  "status": "converged",
+  "criterion": "all",
+  "n_iter": 1000,
+  "residual_drop_orders": 5.716681833000001,
+  "cd_change_window": 1.7711300000005856e-07,
+  "cl_final": 0.3309578289,
+  "cl_error": -3.362749027013834e-07,
   "checks": {
-   "residual_drop": false,
+   "residual_drop": true,
    "cd_cauchy": true,
    "cl_target": true
   },
@@ -25,15 +25,15 @@
    "field": "rms[Rho]"
   }
  },
- "n_iter": 8000,
- "iters_total": 8000,
- "wall_s_total": 14629.342698335648,
+ "n_iter": 1000,
+ "iters_total": 1000,
+ "wall_s_total": 2192.4582257270813,
  "segments": [
   {
    "k": 0,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 1172.5128705501556,
+   "wall_s": 1232.8386375904083,
    "returncode": 0,
    "restart": false
   },
@@ -41,128 +41,16 @@
    "k": 1,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 899.2728688716888,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 2,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 893.7705724239349,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 3,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 892.2060706615448,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 4,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 893.228387594223,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 5,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 893.4604320526123,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 6,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 892.2135026454926,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 7,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 891.7558236122131,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 8,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 887.7662055492401,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 9,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 893.9629437923431,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 10,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 899.6869041919708,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 11,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 904.1868562698364,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 12,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 899.2681798934937,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 13,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 902.2275831699371,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 14,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 904.2403540611267,
-   "returncode": 0,
-   "restart": true
-  },
-  {
-   "k": 15,
-   "iters_requested": 500,
-   "iters_logged": 500,
-   "wall_s": 909.5831429958344,
+   "wall_s": 959.619588136673,
    "returncode": 0,
    "restart": true
   }
  ],
  "timing": {
-  "seconds_per_iter": 1.7192316600000002,
-  "seconds_per_iter_mean": 1.7564904367719698,
-  "startup_s_median": 35.629882241350174,
-  "n_segments": 16
+  "seconds_per_iter": 2.271007165,
+  "seconds_per_iter_mean": 2.1137645430858587,
+  "startup_s_median": 37.52515532404067,
+  "n_segments": 2
  },
  "prepared": {
   "kind": "design",
@@ -180,7 +68,7 @@
    "size_min": 0.0015
   },
   "mesh3d": {
-   "n_cells": 3155444,
+   "n_cells": 3155368,
    "n_wall_nodes": 124996,
    "loft_rows": [
     0,
@@ -226,7 +114,7 @@
    "y_symmetry": -0.381062958481,
    "size_factor": 1.0,
    "radius": 50.0,
-   "mesh_seconds": 230.42652821540833,
+   "mesh_seconds": 244.26888251304626,
    "gmsh_version": "4.15.2",
    "options": {
     "tool": "gmsh (OpenCASCADE loft through the data surface sections)",
@@ -285,15 +173,15 @@
    "aoa": 6.874564409260529,
    "ref_area": 2.4467025988494404
   },
-  "mesh_sha256": "63b2071449b524fc2d99d02cb6c324d6e30f9ee5917973813337aadb4c3c271d",
-  "mesh_bytes": 162166423,
-  "mesh_cells": 3155444,
-  "prepare_s": 230.59894227981567,
+  "mesh_sha256": "7fa6410ad036b92ce3488c32697b49dae195e70be7cedf9f8e371e3ea98ef92b",
+  "mesh_bytes": 162158344,
+  "mesh_cells": 3155368,
+  "prepare_s": 244.4574909210205,
   "memory_prepare": {
-   "peak_used_kb": 2745676,
-   "start_used_kb": 1608960,
+   "peak_used_kb": 2761544,
+   "start_used_kb": 1571896,
    "mem_total_kb": 16366632,
-   "n_samples": 117,
+   "n_samples": 124,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
@@ -306,7 +194,7 @@
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "python": "3.11.18",
   "runner_os": "Linux",
-  "runner_name": "GitHub Actions 1000001304"
+  "runner_name": "GitHub Actions 1000001536"
  },
  "case_definition": {
   "name": "rt4_t4e_p2_guided_s4_h0150",
@@ -409,26 +297,26 @@
    }
   }
  },
- "runner_commit": "b5e8499ed0c3cc35bc85a687daa5d6334e9f05fa",
- "run_id": "47078635893",
+ "runner_commit": "64e5529a99ac5c6b69143d83425312bd1b394a30",
+ "run_id": "47206615263",
  "jobs": [
   {
-   "job_start": 1796290941.0,
+   "job_start": 1796333821.0,
    "run_attempt": "1",
    "job": "run"
   }
  ],
  "memory_solve_jobs": [
   {
-   "peak_used_kb": 7204992,
-   "start_used_kb": 1913040,
+   "peak_used_kb": 7189080,
+   "start_used_kb": 1961416,
    "mem_total_kb": 16366632,
-   "n_samples": 7314,
+   "n_samples": 1097,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
  ],
- "created_utc": "2026-12-03T13:50:10Z",
+ "created_utc": "2026-12-03T22:17:47Z",
  "rt4_check": {
   "inputs": {
    "ok": true,
@@ -444,6 +332,7 @@
     "runner_limits": true,
     "mpi_env": true,
     "su2_version": true,
+    "environment": true,
     "sources": true,
     "surface": true
    },
@@ -459,9 +348,9 @@
     "mesh_sha256": true,
     "solver_config": true
    },
-   "mesh_sha256_recorded": "63b2071449b524fc2d99d02cb6c324d6e30f9ee5917973813337aadb4c3c271d",
+   "mesh_sha256_recorded": "7fa6410ad036b92ce3488c32697b49dae195e70be7cedf9f8e371e3ea98ef92b",
    "mesh_sha256_expected": null
   }
  },
- "final_aoa": 5.891670883
+ "final_aoa": 5.88815711
 }
