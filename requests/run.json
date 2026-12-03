@@ -1,6 +1,15 @@
 {
- "note": "RT4 batch B: all other freeze rt4_runs, h0 0.75e-3 first (configs/rt4.yaml)",
+ "note": "RT4 rerun with the exact RT2 builds: all 68 runs, batch A first, then batch B (configs/rt4.yaml entry 2)",
  "cases": [
+  "rt4_t4e_p2_knn_h0075",
+  "rt4_t4e_p2_guided_s4_h0150",
+  "rt4_t4e_p2_knn_h0150",
+  "rt4_t4e_p2_unguided_h0150",
+  "rt4_t4e_p4_guided_s4_h0150",
+  "rt4_t4e_p2_guided_s4_h0300",
+  "rt4_t4e_p2_knn_h0300",
+  "rt4_t4e_p2_unguided_h0300",
+  "rt4_t4e_p4_guided_s4_h0300",
   "rt4_t4e_p0_guided_t40_h0075",
   "rt4_t4e_p0_knn_h0075",
   "rt4_t4e_p1_guided_t40_h0075",
