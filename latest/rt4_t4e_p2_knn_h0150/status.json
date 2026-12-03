@@ -6,10 +6,10 @@
   "status": "converged",
   "criterion": "all",
   "n_iter": 1000,
-  "residual_drop_orders": 5.271717765,
-  "cd_change_window": 2.808380000001928e-07,
-  "cl_final": 0.3309584429,
-  "cl_error": 2.7772509730850103e-07,
+  "residual_drop_orders": 5.346691595999999,
+  "cd_change_window": 2.461840000003192e-07,
+  "cl_final": 0.3309584875,
+  "cl_error": 3.223250973349856e-07,
   "checks": {
    "residual_drop": true,
    "cd_cauchy": true,
@@ -27,13 +27,13 @@
  },
  "n_iter": 1000,
  "iters_total": 1000,
- "wall_s_total": 1848.1701390743256,
+ "wall_s_total": 2014.0307128429413,
  "segments": [
   {
    "k": 0,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 1047.1330482959747,
+   "wall_s": 1151.7120583057404,
    "returncode": 0,
    "restart": false
   },
@@ -41,15 +41,15 @@
    "k": 1,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 801.0370907783508,
+   "wall_s": 862.3186545372009,
    "returncode": 0,
    "restart": true
   }
  ],
  "timing": {
-  "seconds_per_iter": 1.933991885,
-  "seconds_per_iter_mean": 1.7821564232222222,
-  "startup_s_median": 31.727688203662865,
+  "seconds_per_iter": 2.0523253104999997,
+  "seconds_per_iter_mean": 1.9422104210565654,
+  "startup_s_median": 34.42582071647064,
   "n_segments": 2
  },
  "prepared": {
@@ -68,7 +68,7 @@
    "size_min": 0.0015
   },
   "mesh3d": {
-   "n_cells": 2913480,
+   "n_cells": 2916028,
    "n_wall_nodes": 114070,
    "loft_rows": [
     0,
@@ -114,7 +114,7 @@
    "y_symmetry": -0.357762543183,
    "size_factor": 1.0,
    "radius": 50.0,
-   "mesh_seconds": 209.27454042434692,
+   "mesh_seconds": 225.1869068145752,
    "gmsh_version": "4.15.2",
    "options": {
     "tool": "gmsh (OpenCASCADE loft through the data surface sections)",
@@ -173,15 +173,15 @@
    "aoa": 6.535538434979571,
    "ref_area": 2.17916606280372
   },
-  "mesh_sha256": "de70b4d00e4316c4714a11d7df8c5e8ce660200683260d767bb1b80d1b114c60",
-  "mesh_bytes": 149444594,
-  "mesh_cells": 2913480,
-  "prepare_s": 209.43403029441833,
+  "mesh_sha256": "ce3b595cebf51e69eca747405b4d46a4545c11c7733d19ae277c61af7c4128ba",
+  "mesh_bytes": 149572668,
+  "mesh_cells": 2916028,
+  "prepare_s": 225.35737442970276,
   "memory_prepare": {
-   "peak_used_kb": 2628828,
-   "start_used_kb": 1414840,
+   "peak_used_kb": 2629364,
+   "start_used_kb": 1466644,
    "mem_total_kb": 16366632,
-   "n_samples": 106,
+   "n_samples": 114,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
@@ -194,7 +194,7 @@
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "python": "3.11.18",
   "runner_os": "Linux",
-  "runner_name": "GitHub Actions 1000001301"
+  "runner_name": "GitHub Actions 1000001542"
  },
  "case_definition": {
   "name": "rt4_t4e_p2_knn_h0150",
@@ -297,26 +297,26 @@
    }
   }
  },
- "runner_commit": "b5e8499ed0c3cc35bc85a687daa5d6334e9f05fa",
- "run_id": "47078635893",
+ "runner_commit": "64e5529a99ac5c6b69143d83425312bd1b394a30",
+ "run_id": "47206615263",
  "jobs": [
   {
-   "job_start": 1796290941.0,
+   "job_start": 1796333821.0,
    "run_attempt": "1",
    "job": "run"
   }
  ],
  "memory_solve_jobs": [
   {
-   "peak_used_kb": 6719256,
-   "start_used_kb": 1860948,
+   "peak_used_kb": 6720032,
+   "start_used_kb": 1832976,
    "mem_total_kb": 16366632,
-   "n_samples": 925,
+   "n_samples": 1008,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
  ],
- "created_utc": "2026-12-03T10:16:48Z",
+ "created_utc": "2026-12-03T22:14:28Z",
  "rt4_check": {
   "inputs": {
    "ok": true,
@@ -332,6 +332,7 @@
     "runner_limits": true,
     "mpi_env": true,
     "su2_version": true,
+    "environment": true,
     "sources": true,
     "surface": true
    },
@@ -347,9 +348,9 @@
     "mesh_sha256": true,
     "solver_config": true
    },
-   "mesh_sha256_recorded": "de70b4d00e4316c4714a11d7df8c5e8ce660200683260d767bb1b80d1b114c60",
+   "mesh_sha256_recorded": "ce3b595cebf51e69eca747405b4d46a4545c11c7733d19ae277c61af7c4128ba",
    "mesh_sha256_expected": null
   }
  },
- "final_aoa": 5.916588305
+ "final_aoa": 5.914929652
 }
