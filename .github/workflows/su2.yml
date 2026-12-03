@@ -22,7 +22,7 @@ permissions:
 
 concurrency:
   group: su2-runner
-  cancel-in-progress: true   # RT4 entry 2 (4 Dec 2026), this push only: replaces run 47181250079 (superseded builds)
+  cancel-in-progress: false
 
 jobs:
   plan:
