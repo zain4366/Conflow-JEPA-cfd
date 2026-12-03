@@ -21,6 +21,18 @@ sys.path.insert(0, str(ROOT / "runner"))
 import rt4_check as rc  # noqa: E402
 
 ENV = {"OMPI_MCA_pml": "ob1", "OMPI_MCA_btl": "self,sm", "OMPI_MCA_osc": "^ucx"}
+
+
+def _fake_prefix(root, pins, override=None):
+    meta = Path(root) / "conda-meta"
+    meta.mkdir(parents=True, exist_ok=True)
+    for name, (ver, build) in {**pins, **(override or {})}.items():
+        (meta / f"{name}-{ver}-{build}.json").write_text(json.dumps(dict(name=name, version=ver, build=build)))
+    return str(root)
+
+
+_PREFIX = Path(__file__).resolve().parent / "_rt4_fake_prefix"
+ENV["CONDA_PREFIX"] = _fake_prefix(_PREFIX, rc.pinned_builds())
 SU2 = 'SU2 v8.5.0 "Harrier", The Open-Source CFD Code'
 
 
@@ -89,9 +101,13 @@ def test_mismatch_stops(runs, mutate, key):
     assert key in _mismatch_keys(c)
 
 
-def test_environment_and_version_checked(runs):
+def test_environment_and_version_checked(runs, tmp_path):
     c = runs[0]
     assert "mpi_env" in _mismatch_keys(c, env={})
+    assert "environment" in _mismatch_keys(c, env={k: v for k, v in ENV.items() if k != "CONDA_PREFIX"})
+    other = _fake_prefix(tmp_path / "p", rc.pinned_builds(), override={"gmsh": ("4.15.2", "hc0d6055_13")})
+    assert "environment" in _mismatch_keys(c, env=dict(ENV, CONDA_PREFIX=other))
+    assert set(rc.pinned_builds()) >= {"gmsh", "python-gmsh", "su2", "openmpi", "numpy", "scipy", "python"}
     assert "su2_version" in _mismatch_keys(c, su2_version="SU2 v8.4.0")
 
 
@@ -196,6 +212,7 @@ def test_su2_workflow_limits_parallel_jobs():
 def test_environment_pinned_to_rt2_versions():
     env = yaml.safe_load((ROOT / "env" / "su2-env.yml").read_text())
     deps = set(env["dependencies"])
-    for pin in ("python=3.11.18", "su2=8.5.0", "gmsh=4.15.2", "python-gmsh=4.15.2", "numpy=2.4.6", "scipy=1.17.1",
-                "openmpi=5.0.11"):
+    for pin in ("python=3.11.18=h5f976f7_0_cpython", "su2=8.5.0=py311h97eaa5e_0", "gmsh=4.15.2=h09a0abf_11",
+                "python-gmsh=4.15.2=pyh694c41f_11", "numpy=2.4.6=py311h2e04523_0", "scipy=1.17.1=py311hbe70eeb_1",
+                "openmpi=5.0.11=hee33aa4_0"):   # exact RT2 builds (private repo configs/rt4.yaml entry 2)
         assert pin in deps, pin

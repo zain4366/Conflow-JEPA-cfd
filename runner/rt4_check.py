@@ -3,6 +3,7 @@
 
 The freeze is plan/RT2_FREEZE.json of the private repo (copy in freeze/, SHA-256 pinned below; amendment 1). Two steps:
   check_inputs(case)          before meshing: freeze file and its block hashes, run identity (case name, design, level),
+                              installed conda builds = the exact build pins of env/su2-env.yml (RT4 entry 2, 4 Dec 2026),
                               parameters (SHA-256 of the 38 float64 values), design values (Mach, target CL, reference area,
                               initial AoA), mesh options of the level, the SU2 config the runner will write (frozen Euler
                               template + fixed-CL keys), the convergence rule, runner limits, MPI variables, SU2 version,
@@ -26,6 +27,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 FREEZE_PATH = ROOT / "freeze" / "RT2_FREEZE.json"
 FREEZE_SHA256 = "e7cf637609ab60dc52c69d260352cb25cf50207083ef66d9c12196096385f3d5"
+ENV_FILE = ROOT / "env" / "su2-env.yml"
 SOURCES = {"src/conflow/cfd.py": "runner/conflow/cfd.py", "src/conflow/geometry.py": "runner/conflow/geometry.py",
            "configs/spec.yaml": "configs/spec.yaml"}
 PER_DESIGN_KEYS = ("MACH_NUMBER", "AOA", "REF_AREA")
@@ -77,6 +79,27 @@ class _Rec:
         if self.mismatches:
             raise FreezeMismatch(self.mismatches, self.checks)
         return dict(ok=True, checks=self.checks, **extra)
+
+
+def pinned_builds(env_file=ENV_FILE) -> dict:
+    """name -> (version, build) for every dependency of the runner env file pinned with an exact build string."""
+    import yaml
+    out = {}
+    for dep in yaml.safe_load(Path(env_file).read_text())["dependencies"]:
+        parts = str(dep).split("=")
+        if len(parts) == 3:
+            out[parts[0]] = (parts[1], parts[2])
+    return out
+
+
+def installed_builds(conda_prefix) -> dict:
+    """name -> (version, build) from <prefix>/conda-meta/*.json (what micromamba installed)."""
+    out = {}
+    for p in sorted(Path(conda_prefix).glob("conda-meta/*.json")):
+        m = json.loads(p.read_text())
+        if "name" in m:
+            out[m["name"]] = (m.get("version"), m.get("build"))
+    return out
 
 
 def load_freeze(path=FREEZE_PATH):
@@ -175,6 +198,11 @@ def check_inputs(case, freeze_path=FREEZE_PATH, source_root=ROOT, env=None, su2_
     r.check("mpi_env", not bad_env, f"{bad_env} != {fz['solver']['mpi_env']}")
     r.check("su2_version", f"v{fz['solver']['su2_version']}" in str(su2_version),
             f"{su2_version!r} is not SU2 {fz['solver']['su2_version']}")
+    pins = pinned_builds()
+    prefix = env.get("CONDA_PREFIX")
+    inst = installed_builds(prefix) if prefix else {}
+    bad = {k: dict(pinned=list(v), installed=list(inst[k]) if k in inst else None) for k, v in pins.items() if inst.get(k) != v}
+    r.check("environment", bool(pins) and not bad, f"conda environment {prefix!r} differs from the exact pins: {bad}")
     for frozen, local in SOURCES.items():
         sh = sha256_bytes((Path(source_root) / local).read_bytes())
         r.check("sources", sh == fz["source_files"][frozen], f"{local} {sh} != freeze {frozen} {fz['source_files'][frozen]}")

@@ -43,6 +43,7 @@ jobs:
           { echo "segment=${{ inputs.segment }}"; date -u; nproc; lscpu | head -20; free -g;
             micromamba list | grep -E "^ *(su2|gmsh|python-gmsh|openmpi|numpy|scipy|python) "; SU2_CFD --help | head -1;
           } > work/${{ inputs.case }}/env_seg${{ inputs.segment }}.txt 2>&1 || true
+          micromamba list > work/${{ inputs.case }}/env_full_seg${{ inputs.segment }}.txt 2>&1 || true   # RT4: every package
           cat work/${{ inputs.case }}/env_seg${{ inputs.segment }}.txt
       - name: Run case
         id: run
@@ -61,7 +62,7 @@ jobs:
           python runner/run_case.py --case ${{ inputs.case }} --work work/${{ inputs.case }} \
             --out out/${{ inputs.case }} --job-start ${{ steps.t0.outputs.epoch }} \
             ${{ inputs.last && '--last-job' || '' }}
-          cp work/${{ inputs.case }}/env_seg*.txt out/${{ inputs.case }}/ || true
+          cp work/${{ inputs.case }}/env_seg*.txt work/${{ inputs.case }}/env_full_seg*.txt out/${{ inputs.case }}/ || true
       - name: Save work directory for the next segment
         if: steps.run.outputs.paused == 'true'
         uses: actions/upload-artifact@v4
