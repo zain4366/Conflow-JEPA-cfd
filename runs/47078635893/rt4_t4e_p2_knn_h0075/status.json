@@ -1,11 +1,11 @@
 {
  "case": "rt4_t4e_p2_knn_h0075",
- "status": "paused",
- "stop_reason": "job time budget",
+ "status": "unconverged",
+ "stop_reason": "iteration cap 8000",
  "convergence": {
   "status": "unconverged",
   "criterion": null,
-  "n_iter": 4500,
+  "n_iter": 8000,
   "residual_drop_orders": 4.3276149020000005,
   "cd_change_window": 3.0000004216934606e-12,
   "cl_final": 0.3309581651,
@@ -25,9 +25,9 @@
    "field": "rms[Rho]"
   }
  },
- "n_iter": 4500,
- "iters_total": 4500,
- "wall_s_total": 18195.62277531624,
+ "n_iter": 8000,
+ "iters_total": 8000,
+ "wall_s_total": 32082.21240234375,
  "segments": [
   {
    "k": 0,
@@ -100,13 +100,69 @@
    "wall_s": 1954.366049528122,
    "returncode": 0,
    "restart": true
+  },
+  {
+   "k": 9,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 1974.6761951446533,
+   "returncode": 0,
+   "restart": true
+  },
+  {
+   "k": 10,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 2010.9365758895874,
+   "returncode": 0,
+   "restart": true
+  },
+  {
+   "k": 11,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 1973.1451528072357,
+   "returncode": 0,
+   "restart": true
+  },
+  {
+   "k": 12,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 1953.1011350154877,
+   "returncode": 0,
+   "restart": true
+  },
+  {
+   "k": 13,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 1977.6871602535248,
+   "returncode": 0,
+   "restart": true
+  },
+  {
+   "k": 14,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 1987.1220581531525,
+   "returncode": 0,
+   "restart": true
+  },
+  {
+   "k": 15,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 2009.9213497638702,
+   "returncode": 0,
+   "restart": true
   }
  ],
  "timing": {
-  "seconds_per_iter": 3.712433201,
-  "seconds_per_iter_mean": 3.8743645475490465,
-  "startup_s_median": 83.76480912129045,
-  "n_segments": 9
+  "seconds_per_iter": 3.7281820385,
+  "seconds_per_iter_mean": 3.8393132895756312,
+  "startup_s_median": 84.50161343248703,
+  "n_segments": 16
  },
  "prepared": {
   "kind": "design",
@@ -250,7 +306,7 @@
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "python": "3.11.18",
   "runner_os": "Linux",
-  "runner_name": "GitHub Actions 1000001307"
+  "runner_name": "GitHub Actions 1000001317"
  },
  "case_definition": {
   "name": "rt4_t4e_p2_knn_h0075",
@@ -360,6 +416,11 @@
    "job_start": 1796290940.0,
    "run_attempt": "1",
    "job": "run"
+  },
+  {
+   "job_start": 1796310011.0,
+   "run_attempt": "1",
+   "job": "run"
   }
  ],
  "memory_solve_jobs": [
@@ -370,9 +431,17 @@
    "n_samples": 9097,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
+  },
+  {
+   "peak_used_kb": 10618252,
+   "start_used_kb": 1577748,
+   "mem_total_kb": 16366632,
+   "n_samples": 6943,
+   "interval_s": 2.0,
+   "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
  ],
- "created_utc": "2026-12-03T14:52:44Z",
+ "created_utc": "2026-12-03T18:52:00Z",
  "rt4_check": {
   "inputs": {
    "ok": true,
