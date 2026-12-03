@@ -6,10 +6,10 @@
   "status": "converged",
   "criterion": "all",
   "n_iter": 1000,
-  "residual_drop_orders": 6.991702899000001,
-  "cd_change_window": 1.522400000075058e-08,
-  "cl_final": 0.3309581907,
-  "cl_error": 2.552509731357233e-08,
+  "residual_drop_orders": 6.586215776,
+  "cd_change_window": 2.2080999999805895e-08,
+  "cl_final": 0.3309582045,
+  "cl_error": 3.9325097345166427e-08,
   "checks": {
    "residual_drop": true,
    "cd_cauchy": true,
@@ -27,13 +27,13 @@
  },
  "n_iter": 1000,
  "iters_total": 1000,
- "wall_s_total": 4353.911668777466,
+ "wall_s_total": 4064.099087715149,
  "segments": [
   {
    "k": 0,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 2474.4041566848755,
+   "wall_s": 2293.6582927703857,
    "returncode": 0,
    "restart": false
   },
@@ -41,15 +41,15 @@
    "k": 1,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 1879.5075120925903,
+   "wall_s": 1770.4407949447632,
    "returncode": 0,
    "restart": true
   }
  ],
  "timing": {
-  "seconds_per_iter": 4.564770923499999,
-  "seconds_per_iter_mean": 4.176369132731313,
-  "startup_s_median": 85.61738240623288,
+  "seconds_per_iter": 4.197039676499999,
+  "seconds_per_iter_mean": 3.8959783115040407,
+  "startup_s_median": 81.15975690907442,
   "n_segments": 2
  },
  "prepared": {
@@ -68,7 +68,7 @@
    "size_min": 0.00075
   },
   "mesh3d": {
-   "n_cells": 5974762,
+   "n_cells": 5974372,
    "n_wall_nodes": 211989,
    "loft_rows": [
     0,
@@ -114,7 +114,7 @@
    "y_symmetry": -0.380103172081,
    "size_factor": 1.0,
    "radius": 50.0,
-   "mesh_seconds": 479.5458207130432,
+   "mesh_seconds": 425.9055507183075,
    "gmsh_version": "4.15.2",
    "options": {
     "tool": "gmsh (OpenCASCADE loft through the data surface sections)",
@@ -173,15 +173,15 @@
    "aoa": 6.90381073951994,
    "ref_area": 2.4288846754353886
   },
-  "mesh_sha256": "325777d1e5f4d9c5754ce329f1d458af2c3bb092c329eb4a98423c2971102c04",
-  "mesh_bytes": 308928312,
-  "mesh_cells": 5974762,
-  "prepare_s": 479.8877623081207,
+  "mesh_sha256": "d14c0d870c020ae3c38e69d4530658cbcb04621de42e446e49f8a059a9ab4c54",
+  "mesh_bytes": 308910021,
+  "mesh_cells": 5974372,
+  "prepare_s": 426.18362402915955,
   "memory_prepare": {
-   "peak_used_kb": 4254840,
-   "start_used_kb": 1595448,
-   "mem_total_kb": 16365616,
-   "n_samples": 241,
+   "peak_used_kb": 4208316,
+   "start_used_kb": 1676436,
+   "mem_total_kb": 16366628,
+   "n_samples": 215,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
@@ -189,12 +189,12 @@
  "su2_version": "SU2 v8.5.0 \"Harrier\", The Open-Source CFD Code",
  "machine": {
   "nproc": 4,
-  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
-  "mem_total": "16365616 kB",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "mem_total": "16366628 kB",
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "python": "3.11.18",
   "runner_os": "Linux",
-  "runner_name": "GitHub Actions 1000001345"
+  "runner_name": "GitHub Actions 1000001549"
  },
  "case_definition": {
   "name": "rt4_t4e_p2_guided_t40_h0075",
@@ -297,26 +297,26 @@
    }
   }
  },
- "runner_commit": "d0b940c5441181c64ba6bb304dd3eaa850352457",
- "run_id": "47181250079",
+ "runner_commit": "64e5529a99ac5c6b69143d83425312bd1b394a30",
+ "run_id": "47206615263",
  "jobs": [
   {
-   "job_start": 1796324786.0,
+   "job_start": 1796337456.0,
    "run_attempt": "1",
    "job": "run"
   }
  ],
  "memory_solve_jobs": [
   {
-   "peak_used_kb": 12750704,
-   "start_used_kb": 2651384,
-   "mem_total_kb": 16365616,
-   "n_samples": 2178,
+   "peak_used_kb": 12687796,
+   "start_used_kb": 2601500,
+   "mem_total_kb": 16366628,
+   "n_samples": 2033,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
  ],
- "created_utc": "2026-12-03T20:27:20Z",
+ "created_utc": "2026-12-03T23:52:36Z",
  "rt4_check": {
   "inputs": {
    "ok": true,
@@ -332,6 +332,7 @@
     "runner_limits": true,
     "mpi_env": true,
     "su2_version": true,
+    "environment": true,
     "sources": true,
     "surface": true
    },
@@ -347,9 +348,9 @@
     "mesh_sha256": true,
     "solver_config": true
    },
-   "mesh_sha256_recorded": "325777d1e5f4d9c5754ce329f1d458af2c3bb092c329eb4a98423c2971102c04",
+   "mesh_sha256_recorded": "d14c0d870c020ae3c38e69d4530658cbcb04621de42e446e49f8a059a9ab4c54",
    "mesh_sha256_expected": null
   }
  },
- "final_aoa": 5.879093302
+ "final_aoa": 5.885928415
 }
