@@ -6,10 +6,10 @@
   "status": "converged",
   "criterion": "all",
   "n_iter": 1500,
-  "residual_drop_orders": 5.998543923,
-  "cd_change_window": 5.425400000005215e-08,
-  "cl_final": 0.3309582592,
-  "cl_error": 9.402509731915032e-08,
+  "residual_drop_orders": 6.210804427999999,
+  "cd_change_window": 3.204299999989835e-08,
+  "cl_final": 0.330958212,
+  "cl_error": 4.6825097299585394e-08,
   "checks": {
    "residual_drop": true,
    "cd_cauchy": true,
@@ -27,13 +27,13 @@
  },
  "n_iter": 1500,
  "iters_total": 1500,
- "wall_s_total": 2264.6178107261658,
+ "wall_s_total": 3021.749897480011,
  "segments": [
   {
    "k": 0,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 896.7635722160339,
+   "wall_s": 1216.080029964447,
    "returncode": 0,
    "restart": false
   },
@@ -41,7 +41,7 @@
    "k": 1,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 682.5581810474396,
+   "wall_s": 908.8558902740479,
    "returncode": 0,
    "restart": true
   },
@@ -49,22 +49,22 @@
    "k": 2,
    "iters_requested": 500,
    "iters_logged": 500,
-   "wall_s": 685.2960574626923,
+   "wall_s": 896.8139772415161,
    "returncode": 0,
    "restart": true
   }
  ],
  "timing": {
-  "seconds_per_iter": 1.330558272,
-  "seconds_per_iter_mean": 1.4559076622895621,
-  "startup_s_median": 25.77553158443959,
+  "seconds_per_iter": 1.750475065,
+  "seconds_per_iter_mean": 1.944276126406734,
+  "startup_s_median": 33.64014753804781,
   "n_segments": 3
  },
  "prepared": {
   "kind": "design",
   "downloads": {},
   "surface_sha256": {
-   "builder": "ead38c59a639bd2483bdb2c2810961db91ddd4313e9d7980cb8b4b98f69d8f61",
+   "builder": "53a57e44fe47e6650fcbfd6f6a3cf67aedf422ddbbf891b1a33cd8dc915dbc34",
    "meshed": "ae1274c9f30286e6b4910a96bb043247ad8a23c357a605f0e0f7726bcaefca20"
   },
   "mesh_options": {
@@ -76,7 +76,7 @@
    "size_min": 0.0015
   },
   "mesh3d": {
-   "n_cells": 2640451,
+   "n_cells": 2640551,
    "n_wall_nodes": 102852,
    "loft_rows": [
     0,
@@ -121,7 +121,7 @@
    "y_symmetry": -0.336544011153,
    "size_factor": 1.0,
    "radius": 50.0,
-   "mesh_seconds": 201.84793853759766,
+   "mesh_seconds": 277.30208134651184,
    "gmsh_version": "4.15.2",
    "options": {
     "tool": "gmsh (OpenCASCADE loft through the data surface sections)",
@@ -180,15 +180,15 @@
    "aoa": 4.938226938244952,
    "ref_area": 1.995609646623458
   },
-  "mesh_sha256": "f8a6a57bee64b031f18adf9e00a9015cd2f03c2d47978c736d1439404147d061",
-  "mesh_bytes": 135296623,
-  "mesh_cells": 2640451,
-  "prepare_s": 202.00822591781616,
+  "mesh_sha256": "31f747bdf7f4c3483908673fcd3b3a426b58b16ba82be6a6a973c15d02a10472",
+  "mesh_bytes": 135299475,
+  "mesh_cells": 2640551,
+  "prepare_s": 277.4781093597412,
   "memory_prepare": {
-   "peak_used_kb": 2432364,
-   "start_used_kb": 1356596,
-   "mem_total_kb": 16077528,
-   "n_samples": 102,
+   "peak_used_kb": 2486288,
+   "start_used_kb": 1706564,
+   "mem_total_kb": 16366632,
+   "n_samples": 140,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
@@ -196,12 +196,12 @@
  "su2_version": "SU2 v8.5.0 \"Harrier\", The Open-Source CFD Code",
  "machine": {
   "nproc": 4,
-  "cpu_model": "Intel(R) Xeon(R) 6975P-C",
-  "mem_total": "16077528 kB",
-  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
+  "mem_total": "16366632 kB",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "python": "3.11.18",
   "runner_os": "Linux",
-  "runner_name": "GitHub Actions 1000001302"
+  "runner_name": "GitHub Actions 1000001541"
  },
  "case_definition": {
   "name": "rt4_t4e_p2_unguided_h0150",
@@ -304,26 +304,26 @@
    }
   }
  },
- "runner_commit": "b5e8499ed0c3cc35bc85a687daa5d6334e9f05fa",
- "run_id": "47078635893",
+ "runner_commit": "64e5529a99ac5c6b69143d83425312bd1b394a30",
+ "run_id": "47206615263",
  "jobs": [
   {
-   "job_start": 1796290941.0,
+   "job_start": 1796333823.0,
    "run_attempt": "1",
    "job": "run"
   }
  ],
  "memory_solve_jobs": [
   {
-   "peak_used_kb": 6247648,
-   "start_used_kb": 1764752,
-   "mem_total_kb": 16077528,
-   "n_samples": 1133,
+   "peak_used_kb": 6235656,
+   "start_used_kb": 1774048,
+   "mem_total_kb": 16366632,
+   "n_samples": 1512,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
  ],
- "created_utc": "2026-12-03T10:23:40Z",
+ "created_utc": "2026-12-03T22:32:15Z",
  "rt4_check": {
   "inputs": {
    "ok": true,
@@ -339,6 +339,7 @@
     "runner_limits": true,
     "mpi_env": true,
     "su2_version": true,
+    "environment": true,
     "sources": true,
     "surface": true
    },
@@ -354,9 +355,9 @@
     "mesh_sha256": true,
     "solver_config": true
    },
-   "mesh_sha256_recorded": "f8a6a57bee64b031f18adf9e00a9015cd2f03c2d47978c736d1439404147d061",
+   "mesh_sha256_recorded": "31f747bdf7f4c3483908673fcd3b3a426b58b16ba82be6a6a973c15d02a10472",
    "mesh_sha256_expected": null
   }
  },
- "final_aoa": 3.866228549
+ "final_aoa": 3.874209794
 }
