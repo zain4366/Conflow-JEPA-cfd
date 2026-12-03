@@ -25,8 +25,9 @@ sys.path.insert(0, str(ROOT / "runner"))
 from conflow import cfd  # noqa: E402
 from conflow.records import sha256_file, utc_now  # noqa: E402
 from conflow.spec import load_spec  # noqa: E402
+import rt4_check  # noqa: E402
 
-FINAL = ("converged", "unconverged", "diverged", "failed", "meshed")
+FINAL = ("converged", "unconverged", "diverged", "failed", "meshed", "stopped_freeze_mismatch")
 
 
 def machine() -> dict:
@@ -112,6 +113,8 @@ def main() -> int:
     try:
         mesh_only = cfd.is_mesh_only(case)
         rule = cfd.case_convergence_rule(case)          # RT2 / A7 rule if the case has one, else PLAN section 4
+        if "rt4" in case:                               # RT4: compare with the design freeze before meshing (rt4_check.py)
+            extra["rt4_check"] = dict(inputs=rt4_check.check_inputs(case, su2_version=su2_version()))
         if pp.exists():
             prep = json.loads(pp.read_text())
         else:
@@ -119,6 +122,8 @@ def main() -> int:
                 prep = cfd.prepare_case(case, work, log=print)
             prep["memory_prepare"] = mem.result()
             pp.write_text(json.dumps(prep, indent=1, default=str))
+        if "rt4" in case:                               # RT4: meshed surface, mesh and config again, before SU2 starts
+            extra["rt4_check"]["prepared"] = rt4_check.check_prepared(case, prep)
         if mesh_only:
             st.update(status="meshed", stop_reason="mesh_only case (not solved)")
         else:
@@ -158,6 +163,12 @@ def main() -> int:
                             cl_surface=sw["cl_surface"], cd_surface=sw["cd_surface"], cm_surface=sw["cm_surface"]),
                 cp_rmse_vs_adflow=c["cp_rmse_vs_ref"],
                 note=f"SU2 {case['solver']} vs ADflow RANS-SA; differences are reported, not corrected")
+    except rt4_check.FreezeMismatch as e:  # RT4: stop, report every mismatch, change nothing
+        st["status"] = "stopped_freeze_mismatch"
+        st["stop_reason"] = f"freeze check: {e}"
+        extra["freeze_mismatch"] = e.mismatches
+        extra["freeze_checks"] = e.checks
+        print(json.dumps(dict(freeze_mismatch=e.mismatches), indent=1))
     except Exception as e:  # every failure is recorded in status.json and reported
         st["status"] = "failed"
         st["stop_reason"] = f"{type(e).__name__}: {e}"

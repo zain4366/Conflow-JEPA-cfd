@@ -1,0 +1,101 @@
+{
+ "name": "rt4_t4e_p0_knn_h0150",
+ "kind": "design",
+ "solver": "euler",
+ "mesh": {
+  "type": "euler_tetra",
+  "size_factor": 1.0,
+  "round_decimals": 12,
+  "edge_refine": {
+   "h0": 0.0015,
+   "growth": 0.15
+  },
+  "size_min": 0.0015
+ },
+ "flow": {
+  "ref_length": 1.0,
+  "moment_ref": [
+   0.25,
+   0.0,
+   0.0
+  ],
+  "fixed_cl": {
+   "target_cl": 0.31091183020130947,
+   "dcl_dalpha": 0.1,
+   "update_aoa_iter_limit": 100
+  }
+ },
+ "markers": {
+  "wall": "wing",
+  "far": "farfield",
+  "sym": "symmetry"
+ },
+ "design": {
+  "params": [
+   37.5909736846,
+   4.3320529764,
+   1.5677010984000002,
+   10.9171949098,
+   0.2807532098,
+   0.3739936039,
+   0.7317471855,
+   0.6239522759,
+   0.9439099702,
+   0.9370228043,
+   0.3253003856,
+   0.6386682982,
+   0.4503359601,
+   -3.8408364832,
+   -3.2710538595,
+   -1.267097723,
+   -1.284804345,
+   0.1483614102,
+   0.1221959671,
+   0.2295614152,
+   0.0827037382,
+   0.2656161615,
+   0.2270957122,
+   0.2125569039,
+   0.1620648935,
+   0.3043644307,
+   0.1969521545,
+   -0.1360421272,
+   -0.0405983118,
+   -0.212967311,
+   -0.03801811909999999,
+   -0.1468834017,
+   -0.1014111101,
+   -0.08135900840000002,
+   -0.2125092757,
+   0.1999665598,
+   0.1504392447,
+   0.1483750862
+  ],
+  "mach": 0.78,
+  "aoa_deg": 6.823232412340985,
+  "ref_area": 2.075593511420907,
+  "point": 0,
+  "cohort": "knn",
+  "seed": 0,
+  "params_sha256": "b192e60184b00a72daabdb6bf1aa1d9962b4b41e910ea8c885df6fa5a531c80c",
+  "source_case": "t4e_p0_knn",
+  "ref_area_rule": "built_projected"
+ },
+ "convergence": {
+  "mode": "all",
+  "residual_drop_orders": 5,
+  "cd_window_iters": 200,
+  "cd_change_max": 5e-06,
+  "cl_target_tol": 0.0001
+ },
+ "note": "RT4 primary run: t4e_p0_knn at P1 (M 0.78, target CL 0.310912), edge h0 0.0015, fixed CL from the Task 4 trimmed AoA, amendment 1 rules",
+ "rt4": {
+  "role": "primary",
+  "design": "t4e_p0_knn",
+  "h0": 0.0015,
+  "freeze_sha256": "e7cf637609ab60dc52c69d260352cb25cf50207083ef66d9c12196096385f3d5",
+  "expected": {
+   "surface_meshed_sha256": "41504881887e30c82889b1573205fe415a271533335198644cb9e7f176625b55"
+  }
+ }
+}

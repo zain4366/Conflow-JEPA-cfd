@@ -16,6 +16,14 @@ case definitions. Model code, training data and the manuscript live in a separat
   `status.json` (status, convergence, timing, machine, SU2 version, mesh provenance), `history.csv`,
   `surface_flow.csv`, the last config and log excerpts. Failed and unconverged runs are kept.
 
+## RT4 reruns (Dec 2026)
+* `cases/rt4_*`: the 68 RT4 runs of the design freeze (private repo `plan/RT2_FREEZE.json`, copy in `freeze/`), built by
+  the private repo's `tools/rt4/make_cases.py`. `runner/rt4_check.py` compares each case with the freeze before meshing
+  and before SU2 starts (parameters, design values, mesh options, SU2 config, convergence rule, runner limits, MPI
+  settings, SU2 version, vendored sources, meshed-surface and mesh SHA-256); a mismatch stops the case with status
+  `stopped_freeze_mismatch`.
+* `env/su2-env.yml` is pinned to the versions of the RT2 runs; `su2.yml` runs at most 8 jobs per segment level.
+
 ## Cases
 | case | what |
 |---|---|

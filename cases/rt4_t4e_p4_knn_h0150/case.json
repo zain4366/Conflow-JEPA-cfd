@@ -1,0 +1,101 @@
+{
+ "name": "rt4_t4e_p4_knn_h0150",
+ "kind": "design",
+ "solver": "euler",
+ "mesh": {
+  "type": "euler_tetra",
+  "size_factor": 1.0,
+  "round_decimals": 12,
+  "edge_refine": {
+   "h0": 0.0015,
+   "growth": 0.15
+  },
+  "size_min": 0.0015
+ },
+ "flow": {
+  "ref_length": 1.0,
+  "moment_ref": [
+   0.25,
+   0.0,
+   0.0
+  ],
+  "fixed_cl": {
+   "target_cl": 0.29296772987280045,
+   "dcl_dalpha": 0.1,
+   "update_aoa_iter_limit": 100
+  }
+ },
+ "markers": {
+  "wall": "wing",
+  "far": "farfield",
+  "sym": "symmetry"
+ },
+ "design": {
+  "params": [
+   38.2021547918,
+   5.2001314115,
+   0.6642434127999999,
+   9.3251528246,
+   0.3823208473,
+   0.3743191983,
+   0.4499508942,
+   0.6345578268,
+   0.9716346072,
+   0.9341175693,
+   0.7956865126,
+   0.567257943,
+   0.6178260147,
+   -3.2233263455,
+   -2.0388660402,
+   -1.2503157143,
+   -2.9895471252,
+   0.1880013714,
+   0.1088198669,
+   0.2238384681,
+   0.0575202367,
+   0.1994803821,
+   0.0908915291,
+   0.2388943598,
+   0.0406148179,
+   0.1422957005,
+   0.3025081775,
+   -0.125114917,
+   -0.0373874556,
+   -0.2223497775,
+   0.0472185829,
+   -0.3105593843,
+   0.01765022,
+   -0.1934361964,
+   -0.0843967314,
+   0.0715269378,
+   0.2121269683,
+   0.1504078518
+  ],
+  "mach": 0.85,
+  "aoa_deg": 5.317461729052411,
+  "ref_area": 2.009761288287721,
+  "point": 4,
+  "cohort": "knn",
+  "seed": 0,
+  "params_sha256": "1a87b1b0bcf611616dec63295d877dd6bfa45f496f91b20ef819b8ae5fc2008c",
+  "source_case": "t4e_p4_knn",
+  "ref_area_rule": "built_projected"
+ },
+ "convergence": {
+  "mode": "all",
+  "residual_drop_orders": 5,
+  "cd_window_iters": 200,
+  "cd_change_max": 5e-06,
+  "cl_target_tol": 0.0001
+ },
+ "note": "RT4 primary run: t4e_p4_knn at P5 (M 0.85, target CL 0.292968), edge h0 0.0015, fixed CL from the Task 4 trimmed AoA, amendment 1 rules",
+ "rt4": {
+  "role": "primary",
+  "design": "t4e_p4_knn",
+  "h0": 0.0015,
+  "freeze_sha256": "e7cf637609ab60dc52c69d260352cb25cf50207083ef66d9c12196096385f3d5",
+  "expected": {
+   "surface_meshed_sha256": "ec8e6e932e0ac79b4f517327a4c382dafecde83915f65e6ef738866d77e083d0"
+  }
+ }
+}

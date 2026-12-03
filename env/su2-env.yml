@@ -1,13 +1,16 @@
 # SU2 runner environment (conda-forge). SU2 8.5.0 is built with OpenMPI; its recipe allows python < 3.12.
+# RT4 (3 Dec 2026, private repo configs/rt4.yaml runs.environment): pinned to the versions the RT2 runs used
+# (env_seg1.txt of rt2_fcl_w3_h0150), so the mesher and builder libraries are those the freeze was checked with.
 name: su2
 channels:
   - conda-forge
 dependencies:
-  - python=3.11
+  - python=3.11.18
   - su2=8.5.0
-  - numpy
-  - scipy
+  - openmpi=5.0.11
+  - numpy=2.4.6
+  - scipy=1.17.1
   - pyyaml
   - requests
-  - gmsh
-  - python-gmsh
+  - gmsh=4.15.2
+  - python-gmsh=4.15.2
