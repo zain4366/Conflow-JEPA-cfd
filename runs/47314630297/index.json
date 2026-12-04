@@ -1,0 +1,51 @@
+{
+ "run_id": "47314630297",
+ "created_utc": "2026-12-04T11:26:12Z",
+ "cases": {
+  "rt4_t4e_p0_guided_t40_h0150_polar0": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 500
+  },
+  "rt4_t4e_p0_guided_t40_h0150_polar1": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 500
+  },
+  "rt4_t4e_p0_guided_t40_h0150_polar2": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 500
+  },
+  "rt4_t4e_p3_guided_t40_h0150_polar0": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 1000
+  },
+  "rt4_t4e_p3_guided_t40_h0150_polar1": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 500
+  },
+  "rt4_t4e_p3_guided_t40_h0150_polar2": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 500
+  },
+  "rt4_t4e_p4_guided_s4_h0150_polar0": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 500
+  },
+  "rt4_t4e_p4_guided_s4_h0150_polar1": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 500
+  },
+  "rt4_t4e_p4_guided_s4_h0150_polar2": {
+   "status": "converged",
+   "stop_reason": null,
+   "n_iter": 500
+  }
+ }
+}
