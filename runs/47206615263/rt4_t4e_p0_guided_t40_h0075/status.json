@@ -1,11 +1,11 @@
 {
  "case": "rt4_t4e_p0_guided_t40_h0075",
- "status": "paused",
- "stop_reason": "job time budget",
+ "status": "unconverged",
+ "stop_reason": "iteration cap 8000",
  "convergence": {
   "status": "unconverged",
   "criterion": null,
-  "n_iter": 6000,
+  "n_iter": 8000,
   "residual_drop_orders": 4.0756706430000005,
   "cd_change_window": 6.99999997202938e-12,
   "cl_final": 0.3109118302,
@@ -25,9 +25,9 @@
    "field": "rms[Rho]"
   }
  },
- "n_iter": 6000,
- "iters_total": 6000,
- "wall_s_total": 18625.257729291916,
+ "n_iter": 8000,
+ "iters_total": 8000,
+ "wall_s_total": 25987.01028060913,
  "segments": [
   {
    "k": 0,
@@ -124,13 +124,45 @@
    "wall_s": 1371.4678163528442,
    "returncode": 0,
    "restart": true
+  },
+  {
+   "k": 12,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 1842.6965746879578,
+   "returncode": 0,
+   "restart": true
+  },
+  {
+   "k": 13,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 1843.7260859012604,
+   "returncode": 0,
+   "restart": true
+  },
+  {
+   "k": 14,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 1839.1616480350494,
+   "returncode": 0,
+   "restart": true
+  },
+  {
+   "k": 15,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 1836.1682426929474,
+   "returncode": 0,
+   "restart": true
   }
  ],
  "timing": {
-  "seconds_per_iter": 2.9145807925,
-  "seconds_per_iter_mean": 2.9779336943619525,
-  "startup_s_median": 62.172316112577846,
-  "n_segments": 12
+  "seconds_per_iter": 3.0041465130000002,
+  "seconds_per_iter_mean": 3.113580091386995,
+  "startup_s_median": 63.872774028522144,
+  "n_segments": 16
  },
  "prepared": {
   "kind": "design",
@@ -269,12 +301,12 @@
  "su2_version": "SU2 v8.5.0 \"Harrier\", The Open-Source CFD Code",
  "machine": {
   "nproc": 4,
-  "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
   "mem_total": "16366632 kB",
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "python": "3.11.18",
   "runner_os": "Linux",
-  "runner_name": "GitHub Actions 1000001545"
+  "runner_name": "GitHub Actions 1000001613"
  },
  "case_definition": {
   "name": "rt4_t4e_p0_guided_t40_h0075",
@@ -385,6 +417,11 @@
    "job_start": 1796336313.0,
    "run_attempt": "1",
    "job": "run"
+  },
+  {
+   "job_start": 1796370027.0,
+   "run_attempt": "1",
+   "job": "run"
   }
  ],
  "memory_solve_jobs": [
@@ -395,9 +432,17 @@
    "n_samples": 9311,
    "interval_s": 2.0,
    "source": "MemTotal - MemAvailable, /proc/meminfo"
+  },
+  {
+   "peak_used_kb": 10478864,
+   "start_used_kb": 1449148,
+   "mem_total_kb": 16366632,
+   "n_samples": 3681,
+   "interval_s": 2.0,
+   "source": "MemTotal - MemAvailable, /proc/meminfo"
   }
  ],
- "created_utc": "2026-12-04T03:35:23Z",
+ "created_utc": "2026-12-04T09:43:23Z",
  "rt4_check": {
   "inputs": {
    "ok": true,
