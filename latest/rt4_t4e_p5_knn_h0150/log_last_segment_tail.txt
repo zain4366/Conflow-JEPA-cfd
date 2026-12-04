@@ -1,0 +1,299 @@
+Euler implicit method for the flow equations.
+FGMRES is used for solving the linear system.
+Using a LU-SGS preconditioning.
+Convergence criteria of the linear solver: 1e-06.
+Max number of linear iterations: 2.
+V Multigrid Cycle, with 3 multigrid levels.
+Damping factor for the residual restriction: 0.9.
+Damping factor for the correction prolongation: 0.9.
+No CFL adaptation.
++-------------------------------------------+
+|  MG Level| Presmooth|PostSmooth|CorrectSmo|
++-------------------------------------------+
+|         0|         1|         0|         0|
+|         1|         2|         0|         0|
+|         2|         3|         0|         0|
+|         3|         3|         0|         0|
++-------------------------------------------+
+Courant-Friedrichs-Lewy number:        5
+
+------------------ Convergence Criteria  ( Zone 0 ) ---------------------
+Maximum number of solver subiterations: 500.
+Begin convergence monitoring at iteration 10.
+Residual minimum value: 1e-16.
+Cauchy series min. value: 1e-10.
+Number of Cauchy elements: 100.
+Begin windowed time average at iteration 0.
+
+-------------------- Output Information ( Zone 0 ) ----------------------
+File writing frequency: 
++------------------------------------+
+|                     File| Frequency|
++------------------------------------+
+|                  RESTART|       250|
+|              SURFACE_CSV|       250|
++------------------------------------+
+Writing the convergence history file every 1 inner iterations.
+Writing the screen convergence history every 10 inner iterations.
+The tabular file format is CSV (.csv).
+Convergence history file name: history_seg002.
+Forces breakdown file name: forces_breakdown.dat.
+Surface file name: surface_flow.
+Volume file name: flow.
+Restart file name: restart_flow.dat.
+
+------------- Config File Boundary Information ( Zone 0 ) ---------------
++-----------------------------------------------------------------------+
+|                        Marker Type|                        Marker Name|
++-----------------------------------------------------------------------+
+|                         Euler wall|                               wing|
++-----------------------------------------------------------------------+
+|                          Far-field|                           farfield|
++-----------------------------------------------------------------------+
+|                     Symmetry plane|                           symmetry|
++-----------------------------------------------------------------------+
+
+-------------------- Output Preprocessing ( Zone 0 ) --------------------
+
+WARNING: SURFACE_PRESSURE_DROP can only be computed for at least 2 surfaces (outlet, inlet, ...)
+
+Screen output fields: INNER_ITER, ITER_TIME, WALL_TIME, RMS_DENSITY, LIFT, DRAG
+History output group(s): ITER, RMS_RES, AERO_COEFF, WALL_TIME, AOA, FIXED_CL
+Convergence field(s): RMS_DENSITY
+Warning: No (valid) fields chosen for time convergence monitoring. Time convergence monitoring inactive.
+Volume output fields: COORDINATES, SOLUTION, PRIMITIVE
+
+------------------- Geometry Preprocessing ( Zone 0 ) -------------------
+Three dimensional problem.
+533863 grid points before partitioning.
+2959831 volume elements before partitioning.
+3 surface markers.
+231895 boundary elements in index 0 (Marker = wing).
+6285 boundary elements in index 1 (Marker = symmetry).
+2862 boundary elements in index 2 (Marker = farfield).
+Executing the partitioning functions.
+Building the graph adjacency structure.
+Calling ParMETIS... graph partitioning complete (17425 edge cuts).
+Distributing ParMETIS coloring.
+Rebalancing vertices.
+Rebalancing volume element connectivity.
+Rebalancing markers and surface elements.
+543415 vertices including ghost points. 
+2985864 interior elements including halo cells. 
+2985864 tetrahedra.
+Establishing MPI communication patterns.
+Setting point connectivity.
+Renumbering points (Reverse Cuthill McKee Ordering).
+Recomputing point connectivity.
+Setting element connectivity.
+Checking the numerical grid orientation.
+All volume elements are correctly oriented.
+There has been a re-orientation of 9147 TRIANGLE surface elements.
+Identifying edges and vertices.
+Setting the control volume structure.
+Volume of the computational grid: 500052.
+Searching for the closest normal neighbors to the surfaces.
+Storing a mapping from global to local point index.
+Compute the surface curvature.
+Max K: 9816.16. Mean K: 288.505. Standard deviation K: 889.064.
+Computing mesh quality statistics for the dual control volumes.
++--------------------------------------------------------------+
+|           Mesh Quality Metric|        Minimum|        Maximum|
++--------------------------------------------------------------+
+|    Orthogonality Angle (deg.)|        55.9964|         83.735|
+|     CV Face Area Aspect Ratio|        1.24934|        27.8663|
+|           CV Sub-Volume Ratio|              1|        76.3275|
++--------------------------------------------------------------+
+Setting the multigrid structure. NMG=3
++-------------------------------------------+
+|  MG Level|       CVs|Aggl. Rate|       CFL|
++-------------------------------------------+
+|         0|    533863|    1/1.00|         5|
+|         1|    110009|    1/4.85|   3.33333|
+
+Euler Wall Agglomeration Statistics (45° curvature threshold):
+----------------------------------------------------------------
+  Marker: wing
+    Seeds agglomerated:       7891 (89.1%)
+    Seeds rejected (>45° curv): 964 (10.9%)
+----------------------------------------------------------------
+|         2|     27513|       1/4|  2.222222|
+
+Euler Wall Agglomeration Statistics (45° curvature threshold):
+----------------------------------------------------------------
+  Marker: wing
+    Seeds agglomerated:       2152 (70.1%)
+    Seeds rejected (>45° curv): 918 (29.9%)
+----------------------------------------------------------------
+|         3|     12649|    1/2.18|  1.481481|
++-------------------------------------------+
+
+Euler Wall Agglomeration Statistics (45° curvature threshold):
+----------------------------------------------------------------
+  Marker: wing
+    Seeds agglomerated:       554 (36.4%)
+    Seeds rejected (>45° curv): 967 (63.6%)
+----------------------------------------------------------------
+Finding max control volume width.
+Communicating number of neighbors.
+Semi-span length = -0.4 m.
+Wetted area = 4.5 m^2.
+Area projection in the x-plane = 0.3 m^2, y-plane = 0.3 m^2, z-plane = 2.2 m^2.
+Max. coordinate in the x-direction = 3.3 m, y-direction = -0.4 m, z-direction = 0.4 m.
+Min. coordinate in the x-direction = 0.3 m, y-direction = -3.6 m, z-direction = -0.1 m.
+Computing wall distances.
+
+-------------------- Solver Preprocessing ( Zone 0 ) --------------------
+WARNING: AoA in the solution file (6.377612 deg.) +
+         AoA offset in mesh file (0.000000 deg.) = 6.377612 deg.
+WARNING: SU2 will use the dCD/dCL provided in the direct solution file: 0.044151.
+WARNING: SU2 will use the dCMx/dCL provided in the direct solution file: -1.726478.
+WARNING: SU2 will use the dCMy/dCL provided in the direct solution file: -1.448148.
+WARNING: SU2 will use the dCMz/dCL provided in the direct solution file: -0.340017.
+Inviscid flow: Computing density based on free-stream
+temperature and pressure using the ideal gas law.
+Force coefficients computed using free-stream values.
+
+-- Models:
++------------------------------------------------------------------------------+
+|          Viscosity Model|        Conductivity Model|              Fluid Model|
++------------------------------------------------------------------------------+
+|                        -|                         -|             STANDARD_AIR|
++------------------------------------------------------------------------------+
+-- Fluid properties:
++------------------------------------------------------------------------------+
+|                  Name|    Dim. value|    Ref. value|      Unit|Non-dim. value|
++------------------------------------------------------------------------------+
+|          Gas Constant|       287.058|       290.359|  N.m/kg.K|      0.988631|
+|      Spec. Heat Ratio|             -|             -|         -|           1.4|
++------------------------------------------------------------------------------+
+-- Initial and free-stream conditions:
++------------------------------------------------------------------------------+
+|                  Name|    Dim. value|    Ref. value|      Unit|Non-dim. value|
++------------------------------------------------------------------------------+
+|       Static Pressure|        101325|        102490|        Pa|      0.988631|
+|               Density|       1.22498|       1.22498|    kg/m^3|             1|
+|           Temperature|        288.15|        288.15|         K|             1|
+|          Total Energy|        248623|         83667|   m^2/s^2|       2.97158|
+|            Velocity-X|       287.462|       289.252|       m/s|      0.993811|
+|            Velocity-Y|             0|       289.252|       m/s|             0|
+|            Velocity-Z|       32.1303|       289.252|       m/s|      0.111081|
+|    Velocity Magnitude|       289.252|       289.252|       m/s|             1|
++------------------------------------------------------------------------------+
+|           Mach Number|             -|             -|         -|          0.85|
++------------------------------------------------------------------------------+
+Initialize Jacobian structure (Euler). MG level: 0.
+Initialize Jacobian structure (Euler). MG level: 1.
+Initialize Jacobian structure (Euler). MG level: 2.
+Initialize Jacobian structure (Euler). MG level: 3.
+
+------------------- Numerics Preprocessing ( Zone 0 ) -------------------
+
+----------------- Integration Preprocessing ( Zone 0 ) ------------------
+
+------------------- Iteration Preprocessing ( Zone 0 ) ------------------
+Euler/Navier-Stokes/RANS fluid iteration.
+
+------------------------------ Begin Solver -----------------------------
+
+Simulation Run using the Single-zone Driver
++-----------------------------------------------------------------------------+
+|  Inner_Iter|   Time(sec)|   Time(sec)|    rms[Rho]|          CL|          CD|
++-----------------------------------------------------------------------------+
+|           0|    1.640737|  1.6407e+00|   -9.836702|    0.485419|    0.009985|
+|          10|    1.651267|  1.6024e+00|   -9.988825|    0.485419|    0.009985|
+|          20|    1.648135|  1.6063e+00|  -10.125484|    0.485419|    0.009985|
+|          30|    1.610712|  1.6129e+00|  -10.270942|    0.485419|    0.009985|
+|          40|    1.587372|  1.6090e+00|  -10.404688|    0.485419|    0.009985|
+|          50|    1.576488|  1.6028e+00|  -10.496904|    0.485419|    0.009985|
+|          60|    1.558808|  1.5989e+00|  -10.566696|    0.485419|    0.009985|
+|          70|    1.553750|  1.5982e+00|  -10.623631|    0.485419|    0.009985|
+|          80|    1.647473|  1.5975e+00|  -10.678204|    0.485419|    0.009985|
+|          90|    1.606303|  1.5977e+00|  -10.750661|    0.485419|    0.009985|
+|         100|    1.544076|  1.5954e+00|  -10.820902|    0.485419|    0.009985|
+|         110|    1.583120|  1.5961e+00|   -7.124471|    0.485419|    0.009985|
+|         120|    1.542829|  1.5957e+00|   -7.764559|    0.485415|    0.009985|
+|         130|    1.551754|  1.5955e+00|   -8.084585|    0.485411|    0.009985|
+|         140|    1.580002|  1.5961e+00|   -8.412568|    0.485411|    0.009985|
+|         150|    1.529350|  1.5957e+00|   -8.723588|    0.485412|    0.009985|
+|         160|    1.681694|  1.5954e+00|   -8.959133|    0.485412|    0.009985|
+|         170|    1.545695|  1.5944e+00|   -9.183256|    0.485412|    0.009985|
+|         180|    1.591106|  1.5948e+00|   -9.386974|    0.485412|    0.009985|
+|         190|    1.585746|  1.5942e+00|   -9.584121|    0.485411|    0.009985|
+|         200|    1.560961|  1.5938e+00|   -9.761003|    0.485411|    0.009985|
+|         210|    1.624124|  1.5937e+00|   -8.040796|    0.485411|    0.009985|
+|         220|    1.635161|  1.5938e+00|   -8.675117|    0.485411|    0.009985|
+|         230|    1.587937|  1.5934e+00|   -9.009183|    0.485411|    0.009985|
+|         240|    1.536463|  1.5932e+00|   -9.336615|    0.485411|    0.009985|
+|         250|    1.556105|  1.5926e+00|   -9.657511|    0.485411|    0.009985|
++-----------------------------------------------------------------------+
+|        File Writing Summary       |              Filename             |
++-----------------------------------------------------------------------+
+|SU2 binary restart                 |restart_flow.dat                   |
+Writing Flow Meta-Data file: flow.meta
+|CSV file                           |surface_flow.csv                   |
+Writing Flow Meta-Data file: flow.meta
++-----------------------------------------------------------------------+
++-----------------------------------------------------------------------------+
+|  Inner_Iter|   Time(sec)|   Time(sec)|    rms[Rho]|          CL|          CD|
++-----------------------------------------------------------------------------+
+|         260|    1.604873|  1.5965e+00|   -9.900539|    0.485411|    0.009985|
+|         270|    1.576043|  1.5958e+00|  -10.120620|    0.485411|    0.009985|
+|         280|    1.589971|  1.5956e+00|  -10.318741|    0.485411|    0.009985|
+|         290|    1.571678|  1.5954e+00|  -10.498205|    0.485411|    0.009985|
+|         300|    1.607816|  1.5950e+00|  -10.653254|    0.485411|    0.009985|
+|         310|    1.633521|  1.5948e+00|   -8.032938|    0.485411|    0.009985|
+|         320|    1.616127|  1.5944e+00|   -8.664670|    0.485412|    0.009985|
+|         330|    1.585024|  1.5943e+00|   -9.015242|    0.485412|    0.009985|
+|         340|    1.568333|  1.5939e+00|   -9.351641|    0.485412|    0.009985|
+|         350|    1.630275|  1.5935e+00|   -9.670804|    0.485412|    0.009985|
+|         360|    1.554615|  1.5931e+00|   -9.916127|    0.485412|    0.009985|
+|         370|    1.554726|  1.5931e+00|  -10.141153|    0.485412|    0.009985|
+|         380|    1.575418|  1.5930e+00|  -10.355450|    0.485412|    0.009985|
+|         390|    1.615212|  1.5927e+00|  -10.538946|    0.485412|    0.009985|
+|         400|    1.568670|  1.5922e+00|  -10.710723|    0.485412|    0.009985|
+|         410|    1.568022|  1.5921e+00|   -8.951492|    0.485412|    0.009985|
+|         420|    1.635747|  1.5920e+00|   -9.579251|    0.485412|    0.009985|
+|         430|    1.576240|  1.5916e+00|   -9.932214|    0.485412|    0.009985|
+|         440|    1.639249|  1.5916e+00|  -10.268000|    0.485412|    0.009985|
+|         450|    1.587321|  1.5913e+00|  -10.593201|    0.485412|    0.009985|
+|         460|    1.675791|  1.5912e+00|  -10.838492|    0.485412|    0.009985|
+|         470|    1.538909|  1.5909e+00|  -11.054997|    0.485412|    0.009985|
+|         480|    1.571511|  1.5910e+00|  -11.248949|    0.485412|    0.009985|
+|         490|    1.677033|  1.5912e+00|  -11.409365|    0.485412|    0.009985|
+|         499|    1.560809|  1.5910e+00|  -11.539987|    0.485412|    0.009985|
+
+----------------------------- Solver Exit -------------------------------
+
+Maximum number of iterations reached (ITER = 500) before convergence.
++-----------------------------------------------------------------------+
+|      Convergence Field     |     Value    |   Criterion  |  Converged |
++-----------------------------------------------------------------------+
+|                    rms[Rho]|        -11.54|         < -16|          No|
++-----------------------------------------------------------------------+
+-------------------------------------------------------------------------
++-----------------------------------------------------------------------+
+|        File Writing Summary       |              Filename             |
++-----------------------------------------------------------------------+
+|SU2 binary restart                 |restart_flow.dat                   |
+Writing Flow Meta-Data file: flow.meta
+|CSV file                           |surface_flow.csv                   |
+Writing Flow Meta-Data file: flow.meta
++-----------------------------------------------------------------------+
+
+--------------------------- Finalizing Solver ---------------------------
+Deleted CNumerics container.
+Deleted CIntegration container.
+Deleted CSolver container.
+Deleted CIteration container.
+Deleted CInterface container.
+Deleted CGeometry container.
+Deleted CFreeFormDefBox class.
+Deleted CSurfaceMovement class.
+Deleted CVolumetricMovement class.
+Deleted CConfig container.
+Deleted nInst container.
+Deleted COutput class.
+-------------------------------------------------------------------------
+
+------------------------- Exit Success (SU2_CFD) ------------------------
