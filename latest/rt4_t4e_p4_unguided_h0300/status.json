@@ -1,0 +1,364 @@
+{
+ "case": "rt4_t4e_p4_unguided_h0300",
+ "status": "converged",
+ "stop_reason": null,
+ "convergence": {
+  "status": "converged",
+  "criterion": "all",
+  "n_iter": 1500,
+  "residual_drop_orders": 6.258847107,
+  "cd_change_window": 8.706999999903015e-09,
+  "cl_final": 0.2929677361,
+  "cl_error": 6.2271995338036845e-09,
+  "checks": {
+   "residual_drop": true,
+   "cd_cauchy": true,
+   "cl_target": true
+  },
+  "rule": {
+   "mode": "all",
+   "residual_drop_orders": 5.0,
+   "cd_window_iters": 200,
+   "cd_change_max": 5e-06,
+   "cl_target_tol": 0.0001,
+   "cl_target": 0.29296772987280045,
+   "field": "rms[Rho]"
+  }
+ },
+ "n_iter": 1500,
+ "iters_total": 1500,
+ "wall_s_total": 1234.460793018341,
+ "segments": [
+  {
+   "k": 0,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 496.2232723236084,
+   "returncode": 0,
+   "restart": false
+  },
+  {
+   "k": 1,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 367.17966985702515,
+   "returncode": 0,
+   "restart": true
+  },
+  {
+   "k": 2,
+   "iters_requested": 500,
+   "iters_logged": 500,
+   "wall_s": 371.0578508377075,
+   "returncode": 0,
+   "restart": true
+  }
+ ],
+ "timing": {
+  "seconds_per_iter": 0.721961143,
+  "seconds_per_iter_mean": 0.7962115823656565,
+  "startup_s_median": 13.105805488025112,
+  "n_segments": 3
+ },
+ "prepared": {
+  "kind": "design",
+  "downloads": {},
+  "surface_sha256": {
+   "builder": "7ceab361af977a61c46a23a60a85ce3c7301c9a96cd6b860fc9bc5448df8dcf5",
+   "meshed": "464b26a1260259e018a12bad387c3b8f41ef896ebc5775639ec70b838978bd01"
+  },
+  "mesh_options": {
+   "edge_refine": {
+    "h0": 0.003,
+    "growth": 0.15
+   },
+   "round_decimals": 12,
+   "size_min": 0.003
+  },
+  "mesh3d": {
+   "n_cells": 1400830,
+   "n_wall_nodes": 62011,
+   "loft_rows": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    41,
+    44,
+    48,
+    52,
+    56,
+    60,
+    64,
+    68,
+    72,
+    76,
+    80,
+    84,
+    88,
+    92,
+    96,
+    100,
+    104,
+    108,
+    112,
+    116,
+    120,
+    124,
+    128
+   ],
+   "kink_row": 41,
+   "loft_volume": 0.10995957875284579,
+   "closed_surface_volume": 0.10979214095938102,
+   "wall_to_data_max": 0.0032709713729031087,
+   "wall_to_data_rms": 8.861577973065867e-05,
+   "y_symmetry": -0.339901804247,
+   "size_factor": 1.0,
+   "radius": 50.0,
+   "mesh_seconds": 143.55996823310852,
+   "gmsh_version": "4.15.2",
+   "options": {
+    "tool": "gmsh (OpenCASCADE loft through the data surface sections)",
+    "loft_span_stride": 4,
+    "size_min": 0.0015,
+    "size_wing_max": 0.012,
+    "size_far": 5.0,
+    "curvature_points": 40
+   },
+   "size_min": 0.003,
+   "size_min_scaled": 0.003,
+   "edge_refine": {
+    "h0": 0.003,
+    "growth": 0.15,
+    "h0_scaled": 0.003,
+    "dist_max": 0.06000000000000001,
+    "n_le_curves": 2,
+    "n_te_curves": 4,
+    "stop_at_dist_max": true,
+    "achieved": {
+     "le": {
+      "n_segments": 1267,
+      "median": 0.002998417074968532,
+      "p10": 0.0029978826041290483,
+      "p90": 0.0029984172277010604,
+      "min": 0.0029978825393997175,
+      "max": 0.003147728712293896,
+      "mean": 0.0030012405379689607
+     },
+     "te": {
+      "n_segments": 2104,
+      "median": 0.0031457679753677283,
+      "p10": 0.003077110187047863,
+      "p90": 0.0033064842343783134,
+      "min": 0.0030694750875137067,
+      "max": 0.0036056835667739383,
+      "mean": 0.0031752383747875547
+     }
+    }
+   }
+  },
+  "mesh_file": "mesh.su2",
+  "design": {
+   "mach": 0.85,
+   "aoa_deg": 4.2195575237265075,
+   "ref_area": 2.052741111271191,
+   "point": 4,
+   "cohort": "unguided",
+   "seed": 0,
+   "params_sha256": "3dd6c1c5557e6895168615e4bcc6e3d22e11022ce82ad0062125a7edc5757b67",
+   "source_case": "t4e_p4_unguided",
+   "ref_area_rule": "built_projected"
+  },
+  "flow": {
+   "mach": 0.85,
+   "aoa": 4.2195575237265075,
+   "ref_area": 2.052741111271191
+  },
+  "mesh_sha256": "55be007cd8e5add601db8393639841e857f6c41768d6e731db5aad806cadc8de",
+  "mesh_bytes": 70747936,
+  "mesh_cells": 1400830,
+  "prepare_s": 143.6690318584442,
+  "memory_prepare": {
+   "peak_used_kb": 1750424,
+   "start_used_kb": 1275048,
+   "mem_total_kb": 16077520,
+   "n_samples": 73,
+   "interval_s": 2.0,
+   "source": "MemTotal - MemAvailable, /proc/meminfo"
+  }
+ },
+ "su2_version": "SU2 v8.5.0 \"Harrier\", The Open-Source CFD Code",
+ "machine": {
+  "nproc": 4,
+  "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+  "mem_total": "16077520 kB",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+  "python": "3.11.18",
+  "runner_os": "Linux",
+  "runner_name": "GitHub Actions 1000001595"
+ },
+ "case_definition": {
+  "name": "rt4_t4e_p4_unguided_h0300",
+  "kind": "design",
+  "solver": "euler",
+  "mesh": {
+   "type": "euler_tetra",
+   "size_factor": 1.0,
+   "round_decimals": 12,
+   "edge_refine": {
+    "h0": 0.003,
+    "growth": 0.15
+   },
+   "size_min": 0.003
+  },
+  "flow": {
+   "ref_length": 1.0,
+   "moment_ref": [
+    0.25,
+    0.0,
+    0.0
+   ],
+   "fixed_cl": {
+    "target_cl": 0.29296772987280045,
+    "dcl_dalpha": 0.1,
+    "update_aoa_iter_limit": 100
+   }
+  },
+  "markers": {
+   "wall": "wing",
+   "far": "farfield",
+   "sym": "symmetry"
+  },
+  "design": {
+   "params": [
+    36.18090709616466,
+    5.121835086470469,
+    2.8169175539368694,
+    10.602121992627804,
+    0.2823915985241786,
+    0.3901471115516434,
+    0.8222057494780624,
+    0.6241885408424964,
+    0.94698588040107,
+    0.9550368519730352,
+    0.3976630911427824,
+    0.572993920254993,
+    0.6988268867099057,
+    -2.2266296317779926,
+    -1.9041957066832502,
+    -2.0522465897047435,
+    -2.111074796353082,
+    0.16051989633181887,
+    0.09707432312386677,
+    0.18904690298482507,
+    0.0908194646745854,
+    0.23844842377394332,
+    0.043105317896299775,
+    0.27558170311161695,
+    0.14377084510980098,
+    0.23217190808617405,
+    0.2573696463795693,
+    -0.12834853470081214,
+    -0.038250350421123985,
+    -0.21874514479753032,
+    0.04353893395904723,
+    -0.30514055023918213,
+    0.0029713211188149586,
+    -0.19750683639434985,
+    -0.09552948838840188,
+    0.06964715848851023,
+    0.22707734432153437,
+    0.1453456383081371
+   ],
+   "mach": 0.85,
+   "aoa_deg": 4.2195575237265075,
+   "ref_area": 2.052741111271191,
+   "point": 4,
+   "cohort": "unguided",
+   "seed": 0,
+   "params_sha256": "3dd6c1c5557e6895168615e4bcc6e3d22e11022ce82ad0062125a7edc5757b67",
+   "source_case": "t4e_p4_unguided",
+   "ref_area_rule": "built_projected"
+  },
+  "convergence": {
+   "mode": "all",
+   "residual_drop_orders": 5,
+   "cd_window_iters": 200,
+   "cd_change_max": 5e-06,
+   "cl_target_tol": 0.0001
+  },
+  "note": "RT4 primary run: t4e_p4_unguided at P5 (M 0.85, target CL 0.292968), edge h0 0.003, fixed CL from the Task 4 trimmed AoA, amendment 1 rules",
+  "rt4": {
+   "role": "primary",
+   "design": "t4e_p4_unguided",
+   "h0": 0.003,
+   "freeze_sha256": "e7cf637609ab60dc52c69d260352cb25cf50207083ef66d9c12196096385f3d5",
+   "expected": {
+    "surface_meshed_sha256": "464b26a1260259e018a12bad387c3b8f41ef896ebc5775639ec70b838978bd01"
+   }
+  }
+ },
+ "runner_commit": "64e5529a99ac5c6b69143d83425312bd1b394a30",
+ "run_id": "47206615263",
+ "jobs": [
+  {
+   "job_start": 1796361434.0,
+   "run_attempt": "1",
+   "job": "run"
+  }
+ ],
+ "memory_solve_jobs": [
+  {
+   "peak_used_kb": 3934520,
+   "start_used_kb": 1465056,
+   "mem_total_kb": 16077520,
+   "n_samples": 619,
+   "interval_s": 2.0,
+   "source": "MemTotal - MemAvailable, /proc/meminfo"
+  }
+ ],
+ "created_utc": "2026-12-04T05:40:22Z",
+ "rt4_check": {
+  "inputs": {
+   "ok": true,
+   "checks": {
+    "freeze_file": true,
+    "freeze_sha256": true,
+    "run": true,
+    "params_sha256": true,
+    "design": true,
+    "mesh_options": true,
+    "convergence": true,
+    "solver_config": true,
+    "runner_limits": true,
+    "mpi_env": true,
+    "su2_version": true,
+    "environment": true,
+    "sources": true,
+    "surface": true
+   },
+   "freeze_sha256": "e7cf637609ab60dc52c69d260352cb25cf50207083ef66d9c12196096385f3d5",
+   "params_sha256": "3dd6c1c5557e6895168615e4bcc6e3d22e11022ce82ad0062125a7edc5757b67",
+   "surface_meshed_sha256": "464b26a1260259e018a12bad387c3b8f41ef896ebc5775639ec70b838978bd01",
+   "level": "h0300"
+  },
+  "prepared": {
+   "ok": true,
+   "checks": {
+    "surface": true,
+    "mesh_sha256": true,
+    "solver_config": true
+   },
+   "mesh_sha256_recorded": "55be007cd8e5add601db8393639841e857f6c41768d6e731db5aad806cadc8de",
+   "mesh_sha256_expected": null
+  }
+ },
+ "final_aoa": 3.560884786
+}
